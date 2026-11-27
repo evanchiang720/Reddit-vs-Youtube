@@ -1,0 +1,72 @@
+{
+  "source_file": "data\\youtube_studio_raw.csv",
+  "source_sha256": "09b4156799b14d33cb61344138df949c19435fa366d530b2aa043f6fad36e214",
+  "salt": "cse258r-a2-youtube-v1",
+  "cleaning_summary": {
+    "raw_rows": 6451,
+    "invalid_id_rows_removed": 0,
+    "invalid_title_rows_removed": 0,
+    "invalid_date_rows_removed": 0,
+    "duplicate_rows_removed": 0,
+    "cleaned_unique_videos": 6451,
+    "valid_thumbnails": 6396,
+    "missing_thumbnails": 55,
+    "thumbnail_sizes": {
+      "480x360": 6396
+    },
+    "missing_outcomes_after_cleaning": {
+      "avg_percentage_viewed": 1
+    }
+  },
+  "partition_summary": {
+    "train": {
+      "before_title_mask": 4600,
+      "removed_seen_title": 0,
+      "retained": 4600,
+      "with_thumbnail": 4559
+    },
+    "validation": {
+      "before_title_mask": 959,
+      "removed_seen_title": 3,
+      "retained": 956,
+      "with_thumbnail": 947
+    },
+    "test": {
+      "before_title_mask": 892,
+      "removed_seen_title": 3,
+      "retained": 889,
+      "with_thumbnail": 884
+    }
+  },
+  "input_fields": [
+    "video_id",
+    "publish_date",
+    "year",
+    "weekday",
+    "duration_seconds",
+    "title",
+    "has_thumbnail",
+    "thumb_width",
+    "thumb_height",
+    "log_length",
+    "digit_fraction",
+    "punctuation_fraction",
+    "has_question",
+    "has_exclamation",
+    "has_ellipsis",
+    "has_bracket"
+  ],
+  "outcome_fields": [
+    "views",
+    "engaged_views",
+    "watch_time_hours",
+    "avg_percentage_viewed",
+    "impressions",
+    "impressions_ctr_pct",
+    "subscribers_gained",
+    "subscribers_net",
+    "likes",
+    "dislikes",
+    "comments"
+  ]
+}

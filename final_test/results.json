@@ -1,0 +1,4714 @@
+{
+  "sklearn_version": "1.2.1",
+  "inclusion_rule": "has_thumbnail == True and publish_date < 2026-10-30",
+  "counts": {
+    "train": 4482,
+    "validation": 930,
+    "test": 874
+  },
+  "primary_target": "views > 4094.0",
+  "train_q75_views": 4094.0,
+  "constant_reference": {
+    "train_ap": 0.250111557340473,
+    "validation_ap": 0.22580645161290322,
+    "test_ap": 0.2402745995423341
+  },
+  "tfidf_vocab_size": 3808,
+  "svd_explained_variance_sum": 0.5897532078703978,
+  "primary_models": {
+    "R2_form_only": {
+      "fit_seconds": 0.0,
+      "features": 7,
+      "iterations": [
+        10
+      ],
+      "warnings": [],
+      "train": {
+        "posts": 4482,
+        "positives": 1121,
+        "positive_fraction": 0.250111557340473,
+        "ap": 0.3302221336672358,
+        "roc_auc": 0.6121685991993484,
+        "by_duration": {
+          "le_60s": {
+            "posts": 967,
+            "positives": 301,
+            "positive_fraction": 0.3112719751809721,
+            "ap": 0.37575604549150204,
+            "roc_auc": 0.5749453772709586
+          },
+          "61_to_600s": {
+            "posts": 571,
+            "positives": 68,
+            "positive_fraction": 0.1190893169877408,
+            "ap": 0.18386019873794757,
+            "roc_auc": 0.6364606478774413
+          },
+          "gt_600s": {
+            "posts": 2944,
+            "positives": 752,
+            "positive_fraction": 0.2554347826086957,
+            "ap": 0.3514916300553144,
+            "roc_auc": 0.6269570682559403
+          }
+        }
+      },
+      "validation": {
+        "posts": 930,
+        "positives": 210,
+        "positive_fraction": 0.22580645161290322,
+        "ap": 0.30876865558109245,
+        "roc_auc": 0.6127083333333333,
+        "by_duration": {
+          "le_60s": {
+            "posts": 173,
+            "positives": 55,
+            "positive_fraction": 0.3179190751445087,
+            "ap": 0.44404013457482594,
+            "roc_auc": 0.6054699537750385
+          },
+          "61_to_600s": {
+            "posts": 114,
+            "positives": 7,
+            "positive_fraction": 0.06140350877192982,
+            "ap": 0.11393056472238733,
+            "roc_auc": 0.6214953271028039
+          },
+          "gt_600s": {
+            "posts": 643,
+            "positives": 148,
+            "positive_fraction": 0.2301710730948678,
+            "ap": 0.3092295043147622,
+            "roc_auc": 0.613110838110838
+          }
+        }
+      },
+      "test": {
+        "posts": 874,
+        "positives": 210,
+        "positive_fraction": 0.2402745995423341,
+        "ap": 0.33655010688113396,
+        "roc_auc": 0.6415017211703959,
+        "by_duration": {
+          "le_60s": {
+            "posts": 190,
+            "positives": 47,
+            "positive_fraction": 0.24736842105263157,
+            "ap": 0.2737102464331177,
+            "roc_auc": 0.5237315875613747
+          },
+          "61_to_600s": {
+            "posts": 101,
+            "positives": 9,
+            "positive_fraction": 0.0891089108910891,
+            "ap": 0.24001924001924002,
+            "roc_auc": 0.7041062801932367
+          },
+          "gt_600s": {
+            "posts": 583,
+            "positives": 154,
+            "positive_fraction": 0.2641509433962264,
+            "ap": 0.39039399880863096,
+            "roc_auc": 0.6711243302152392
+          }
+        }
+      }
+    },
+    "B": {
+      "fit_seconds": 0.0,
+      "features": 12,
+      "iterations": [
+        33
+      ],
+      "warnings": [],
+      "train": {
+        "posts": 4482,
+        "positives": 1121,
+        "positive_fraction": 0.250111557340473,
+        "ap": 0.5272302370920009,
+        "roc_auc": 0.7602542518859745,
+        "by_duration": {
+          "le_60s": {
+            "posts": 967,
+            "positives": 301,
+            "positive_fraction": 0.3112719751809721,
+            "ap": 0.42885813802829736,
+            "roc_auc": 0.6795267027825167
+          },
+          "61_to_600s": {
+            "posts": 571,
+            "positives": 68,
+            "positive_fraction": 0.1190893169877408,
+            "ap": 0.13755681254427918,
+            "roc_auc": 0.5425681206876388
+          },
+          "gt_600s": {
+            "posts": 2944,
+            "positives": 752,
+            "positive_fraction": 0.2554347826086957,
+            "ap": 0.6482026138195011,
+            "roc_auc": 0.823003923842988
+          }
+        }
+      },
+      "validation": {
+        "posts": 930,
+        "positives": 210,
+        "positive_fraction": 0.22580645161290322,
+        "ap": 0.469991645786622,
+        "roc_auc": 0.7305654761904762,
+        "by_duration": {
+          "le_60s": {
+            "posts": 173,
+            "positives": 55,
+            "positive_fraction": 0.3179190751445087,
+            "ap": 0.37542797026785096,
+            "roc_auc": 0.5805855161787365
+          },
+          "61_to_600s": {
+            "posts": 114,
+            "positives": 7,
+            "positive_fraction": 0.06140350877192982,
+            "ap": 0.14731374494682256,
+            "roc_auc": 0.5233644859813085
+          },
+          "gt_600s": {
+            "posts": 643,
+            "positives": 148,
+            "positive_fraction": 0.2301710730948678,
+            "ap": 0.5713237110264398,
+            "roc_auc": 0.802914277914278
+          }
+        }
+      },
+      "test": {
+        "posts": 874,
+        "positives": 210,
+        "positive_fraction": 0.2402745995423341,
+        "ap": 0.579822302718814,
+        "roc_auc": 0.783899885255307,
+        "by_duration": {
+          "le_60s": {
+            "posts": 190,
+            "positives": 47,
+            "positive_fraction": 0.24736842105263157,
+            "ap": 0.4112178567396409,
+            "roc_auc": 0.714030650200863
+          },
+          "61_to_600s": {
+            "posts": 101,
+            "positives": 9,
+            "positive_fraction": 0.0891089108910891,
+            "ap": 0.23174445416155534,
+            "roc_auc": 0.6086956521739131
+          },
+          "gt_600s": {
+            "posts": 583,
+            "positives": 154,
+            "positive_fraction": 0.2641509433962264,
+            "ap": 0.7001877295001895,
+            "roc_auc": 0.8370720188902007
+          }
+        }
+      }
+    },
+    "BT_form": {
+      "fit_seconds": 0.016,
+      "features": 19,
+      "iterations": [
+        48
+      ],
+      "warnings": [],
+      "train": {
+        "posts": 4482,
+        "positives": 1121,
+        "positive_fraction": 0.250111557340473,
+        "ap": 0.572780584666776,
+        "roc_auc": 0.7704062525463276,
+        "by_duration": {
+          "le_60s": {
+            "posts": 967,
+            "positives": 301,
+            "positive_fraction": 0.3112719751809721,
+            "ap": 0.43275789822725935,
+            "roc_auc": 0.6770100665449503
+          },
+          "61_to_600s": {
+            "posts": 571,
+            "positives": 68,
+            "positive_fraction": 0.1190893169877408,
+            "ap": 0.18691292764552475,
+            "roc_auc": 0.6163752777452929
+          },
+          "gt_600s": {
+            "posts": 2944,
+            "positives": 752,
+            "positive_fraction": 0.2554347826086957,
+            "ap": 0.684787985993905,
+            "roc_auc": 0.8220978849588445
+          }
+        }
+      },
+      "validation": {
+        "posts": 930,
+        "positives": 210,
+        "positive_fraction": 0.22580645161290322,
+        "ap": 0.5380079078294615,
+        "roc_auc": 0.7487103174603175,
+        "by_duration": {
+          "le_60s": {
+            "posts": 173,
+            "positives": 55,
+            "positive_fraction": 0.3179190751445087,
+            "ap": 0.3846393297166154,
+            "roc_auc": 0.5983050847457627
+          },
+          "61_to_600s": {
+            "posts": 114,
+            "positives": 7,
+            "positive_fraction": 0.06140350877192982,
+            "ap": 0.21805813234384663,
+            "roc_auc": 0.7022696929238985
+          },
+          "gt_600s": {
+            "posts": 643,
+            "positives": 148,
+            "positive_fraction": 0.2301710730948678,
+            "ap": 0.6295127054986236,
+            "roc_auc": 0.802948402948403
+          }
+        }
+      },
+      "test": {
+        "posts": 874,
+        "positives": 210,
+        "positive_fraction": 0.2402745995423341,
+        "ap": 0.6380469457260926,
+        "roc_auc": 0.7917383820998277,
+        "by_duration": {
+          "le_60s": {
+            "posts": 190,
+            "positives": 47,
+            "positive_fraction": 0.24736842105263157,
+            "ap": 0.3845554852552316,
+            "roc_auc": 0.6618062788275554
+          },
+          "61_to_600s": {
+            "posts": 101,
+            "positives": 9,
+            "positive_fraction": 0.0891089108910891,
+            "ap": 0.19416756877263117,
+            "roc_auc": 0.6992753623188406
+          },
+          "gt_600s": {
+            "posts": 583,
+            "positives": 154,
+            "positive_fraction": 0.2641509433962264,
+            "ap": 0.7682524268599001,
+            "roc_auc": 0.8373142009505645
+          }
+        }
+      }
+    },
+    "BT_tfidf": {
+      "fit_seconds": 0.094,
+      "features": 3827,
+      "iterations": [
+        127
+      ],
+      "warnings": [],
+      "train": {
+        "posts": 4482,
+        "positives": 1121,
+        "positive_fraction": 0.250111557340473,
+        "ap": 0.8718664527093859,
+        "roc_auc": 0.9451129222458057,
+        "by_duration": {
+          "le_60s": {
+            "posts": 967,
+            "positives": 301,
+            "positive_fraction": 0.3112719751809721,
+            "ap": 0.8208899951709571,
+            "roc_auc": 0.889811738648948
+          },
+          "61_to_600s": {
+            "posts": 571,
+            "positives": 68,
+            "positive_fraction": 0.1190893169877408,
+            "ap": 0.48147128048461396,
+            "roc_auc": 0.8734943281487545
+          },
+          "gt_600s": {
+            "posts": 2944,
+            "positives": 752,
+            "positive_fraction": 0.2554347826086957,
+            "ap": 0.9133966120278089,
+            "roc_auc": 0.9651118914039447
+          }
+        }
+      },
+      "validation": {
+        "posts": 930,
+        "positives": 210,
+        "positive_fraction": 0.22580645161290322,
+        "ap": 0.8099727211888149,
+        "roc_auc": 0.920866402116402,
+        "by_duration": {
+          "le_60s": {
+            "posts": 173,
+            "positives": 55,
+            "positive_fraction": 0.3179190751445087,
+            "ap": 0.6254059372707129,
+            "roc_auc": 0.7736517719568566
+          },
+          "61_to_600s": {
+            "posts": 114,
+            "positives": 7,
+            "positive_fraction": 0.06140350877192982,
+            "ap": 0.3103663762048855,
+            "roc_auc": 0.8878504672897196
+          },
+          "gt_600s": {
+            "posts": 643,
+            "positives": 148,
+            "positive_fraction": 0.2301710730948678,
+            "ap": 0.8837638298573954,
+            "roc_auc": 0.952962052962053
+          }
+        }
+      },
+      "test": {
+        "posts": 874,
+        "positives": 210,
+        "positive_fraction": 0.2402745995423341,
+        "ap": 0.861728241216818,
+        "roc_auc": 0.9284781985083189,
+        "by_duration": {
+          "le_60s": {
+            "posts": 190,
+            "positives": 47,
+            "positive_fraction": 0.24736842105263157,
+            "ap": 0.606625742574991,
+            "roc_auc": 0.7925903883350691
+          },
+          "61_to_600s": {
+            "posts": 101,
+            "positives": 9,
+            "positive_fraction": 0.0891089108910891,
+            "ap": 0.4205249344784228,
+            "roc_auc": 0.7777777777777778
+          },
+          "gt_600s": {
+            "posts": 583,
+            "positives": 154,
+            "positive_fraction": 0.2641509433962264,
+            "ap": 0.928376862519628,
+            "roc_auc": 0.9639602821421004
+          }
+        }
+      }
+    },
+    "BI": {
+      "fit_seconds": 0.328,
+      "features": 524,
+      "iterations": [
+        103
+      ],
+      "warnings": [],
+      "train": {
+        "posts": 4482,
+        "positives": 1121,
+        "positive_fraction": 0.250111557340473,
+        "ap": 0.6812580370779416,
+        "roc_auc": 0.8489765986026949,
+        "by_duration": {
+          "le_60s": {
+            "posts": 967,
+            "positives": 301,
+            "positive_fraction": 0.3112719751809721,
+            "ap": 0.6119861470461775,
+            "roc_auc": 0.776585555655323
+          },
+          "61_to_600s": {
+            "posts": 571,
+            "positives": 68,
+            "positive_fraction": 0.1190893169877408,
+            "ap": 0.18022997460064402,
+            "roc_auc": 0.594053327096246
+          },
+          "gt_600s": {
+            "posts": 2944,
+            "positives": 752,
+            "positive_fraction": 0.2554347826086957,
+            "ap": 0.764283170794464,
+            "roc_auc": 0.8978138589066628
+          }
+        }
+      },
+      "validation": {
+        "posts": 930,
+        "positives": 210,
+        "positive_fraction": 0.22580645161290322,
+        "ap": 0.6098058543792633,
+        "roc_auc": 0.8167724867724868,
+        "by_duration": {
+          "le_60s": {
+            "posts": 173,
+            "positives": 55,
+            "positive_fraction": 0.3179190751445087,
+            "ap": 0.4670866547317215,
+            "roc_auc": 0.6697996918335901
+          },
+          "61_to_600s": {
+            "posts": 114,
+            "positives": 7,
+            "positive_fraction": 0.06140350877192982,
+            "ap": 0.1336482446051717,
+            "roc_auc": 0.5487316421895861
+          },
+          "gt_600s": {
+            "posts": 643,
+            "positives": 148,
+            "positive_fraction": 0.2301710730948678,
+            "ap": 0.7083993570152614,
+            "roc_auc": 0.8787196287196287
+          }
+        }
+      },
+      "test": {
+        "posts": 874,
+        "positives": 210,
+        "positive_fraction": 0.2402745995423341,
+        "ap": 0.6881861563027878,
+        "roc_auc": 0.8363238668961559,
+        "by_duration": {
+          "le_60s": {
+            "posts": 190,
+            "positives": 47,
+            "positive_fraction": 0.24736842105263157,
+            "ap": 0.4853683643310519,
+            "roc_auc": 0.7458711501264693
+          },
+          "61_to_600s": {
+            "posts": 101,
+            "positives": 9,
+            "positive_fraction": 0.0891089108910891,
+            "ap": 0.1858662760623545,
+            "roc_auc": 0.6654589371980676
+          },
+          "gt_600s": {
+            "posts": 583,
+            "positives": 154,
+            "positive_fraction": 0.2641509433962264,
+            "ap": 0.7858844870857714,
+            "roc_auc": 0.8803771985590167
+          }
+        }
+      }
+    },
+    "BTI": {
+      "fit_seconds": 0.656,
+      "features": 4339,
+      "iterations": [
+        155
+      ],
+      "warnings": [],
+      "train": {
+        "posts": 4482,
+        "positives": 1121,
+        "positive_fraction": 0.250111557340473,
+        "ap": 0.8869735598239947,
+        "roc_auc": 0.9524434260756153,
+        "by_duration": {
+          "le_60s": {
+            "posts": 967,
+            "positives": 301,
+            "positive_fraction": 0.3112719751809721,
+            "ap": 0.8259224493883477,
+            "roc_auc": 0.9039487992976366
+          },
+          "61_to_600s": {
+            "posts": 571,
+            "positives": 68,
+            "positive_fraction": 0.1190893169877408,
+            "ap": 0.514116829993329,
+            "roc_auc": 0.8825283592562274
+          },
+          "gt_600s": {
+            "posts": 2944,
+            "positives": 752,
+            "positive_fraction": 0.2554347826086957,
+            "ap": 0.9257678745854176,
+            "roc_auc": 0.9697558335921727
+          }
+        }
+      },
+      "validation": {
+        "posts": 930,
+        "positives": 210,
+        "positive_fraction": 0.22580645161290322,
+        "ap": 0.8187391259104888,
+        "roc_auc": 0.928234126984127,
+        "by_duration": {
+          "le_60s": {
+            "posts": 173,
+            "positives": 55,
+            "positive_fraction": 0.3179190751445087,
+            "ap": 0.6198709915382732,
+            "roc_auc": 0.786286594761171
+          },
+          "61_to_600s": {
+            "posts": 114,
+            "positives": 7,
+            "positive_fraction": 0.06140350877192982,
+            "ap": 0.3033008658008658,
+            "roc_auc": 0.8731642189586114
+          },
+          "gt_600s": {
+            "posts": 643,
+            "positives": 148,
+            "positive_fraction": 0.2301710730948678,
+            "ap": 0.8909713622313664,
+            "roc_auc": 0.958940758940759
+          }
+        }
+      },
+      "test": {
+        "posts": 874,
+        "positives": 210,
+        "positive_fraction": 0.2402745995423341,
+        "ap": 0.86127712357276,
+        "roc_auc": 0.9289873780837636,
+        "by_duration": {
+          "le_60s": {
+            "posts": 190,
+            "positives": 47,
+            "positive_fraction": 0.24736842105263157,
+            "ap": 0.6003302636055543,
+            "roc_auc": 0.788424341615831
+          },
+          "61_to_600s": {
+            "posts": 101,
+            "positives": 9,
+            "positive_fraction": 0.0891089108910891,
+            "ap": 0.3893097643097643,
+            "roc_auc": 0.7971014492753623
+          },
+          "gt_600s": {
+            "posts": 583,
+            "positives": 154,
+            "positive_fraction": 0.2641509433962264,
+            "ap": 0.9298242458142139,
+            "roc_auc": 0.9639148730057822
+          }
+        }
+      }
+    },
+    "NL_B": {
+      "fit_seconds": 1.094,
+      "features": 12,
+      "n_iter": 200,
+      "train": {
+        "posts": 4482,
+        "positives": 1121,
+        "positive_fraction": 0.250111557340473,
+        "ap": 0.7933698520828301,
+        "roc_auc": 0.9060680827278105,
+        "by_duration": {
+          "le_60s": {
+            "posts": 967,
+            "positives": 301,
+            "positive_fraction": 0.3112719751809721,
+            "ap": 0.6367134627380163,
+            "roc_auc": 0.7982326180000598
+          },
+          "61_to_600s": {
+            "posts": 571,
+            "positives": 68,
+            "positive_fraction": 0.1190893169877408,
+            "ap": 0.39992387993338874,
+            "roc_auc": 0.8358379136943047
+          },
+          "gt_600s": {
+            "posts": 2944,
+            "positives": 752,
+            "positive_fraction": 0.2554347826086957,
+            "ap": 0.8622392071720111,
+            "roc_auc": 0.9370744316858208
+          }
+        }
+      },
+      "validation": {
+        "posts": 930,
+        "positives": 210,
+        "positive_fraction": 0.22580645161290322,
+        "ap": 0.6627544344924635,
+        "roc_auc": 0.8188525132275133,
+        "by_duration": {
+          "le_60s": {
+            "posts": 173,
+            "positives": 55,
+            "positive_fraction": 0.3179190751445087,
+            "ap": 0.4887322902954014,
+            "roc_auc": 0.6401386748844377
+          },
+          "61_to_600s": {
+            "posts": 114,
+            "positives": 7,
+            "positive_fraction": 0.06140350877192982,
+            "ap": 0.11722663305801567,
+            "roc_auc": 0.6221628838451269
+          },
+          "gt_600s": {
+            "posts": 643,
+            "positives": 148,
+            "positive_fraction": 0.2301710730948678,
+            "ap": 0.7304906934181274,
+            "roc_auc": 0.8575075075075076
+          }
+        }
+      },
+      "test": {
+        "posts": 874,
+        "positives": 210,
+        "positive_fraction": 0.2402745995423341,
+        "ap": 0.7627741701274223,
+        "roc_auc": 0.8694026104417671,
+        "by_duration": {
+          "le_60s": {
+            "posts": 190,
+            "positives": 47,
+            "positive_fraction": 0.24736842105263157,
+            "ap": 0.42801755729796725,
+            "roc_auc": 0.7379854188364826
+          },
+          "61_to_600s": {
+            "posts": 101,
+            "positives": 9,
+            "positive_fraction": 0.0891089108910891,
+            "ap": 0.49015713265811617,
+            "roc_auc": 0.8309178743961352
+          },
+          "gt_600s": {
+            "posts": 583,
+            "positives": 154,
+            "positive_fraction": 0.2641509433962264,
+            "ap": 0.8383417701147529,
+            "roc_auc": 0.8978899887990798
+          }
+        }
+      }
+    },
+    "NL_BT": {
+      "fit_seconds": 3.844,
+      "features": 83,
+      "n_iter": 200,
+      "train": {
+        "posts": 4482,
+        "positives": 1121,
+        "positive_fraction": 0.250111557340473,
+        "ap": 0.9996028126848261,
+        "roc_auc": 0.9998688848657835,
+        "by_duration": {
+          "le_60s": {
+            "posts": 967,
+            "positives": 301,
+            "positive_fraction": 0.3112719751809721,
+            "ap": 0.998166925248855,
+            "roc_auc": 0.9991719294044875
+          },
+          "61_to_600s": {
+            "posts": 571,
+            "positives": 68,
+            "positive_fraction": 0.1190893169877408,
+            "ap": 0.9966164210857293,
+            "roc_auc": 0.999532218453982
+          },
+          "gt_600s": {
+            "posts": 2944,
+            "positives": 752,
+            "positive_fraction": 0.2554347826086957,
+            "ap": 1.0,
+            "roc_auc": 1.0
+          }
+        }
+      },
+      "validation": {
+        "posts": 930,
+        "positives": 210,
+        "positive_fraction": 0.22580645161290322,
+        "ap": 0.8148829708138804,
+        "roc_auc": 0.9194576719576719,
+        "by_duration": {
+          "le_60s": {
+            "posts": 173,
+            "positives": 55,
+            "positive_fraction": 0.3179190751445087,
+            "ap": 0.6102861907027771,
+            "roc_auc": 0.7354391371340524
+          },
+          "61_to_600s": {
+            "posts": 114,
+            "positives": 7,
+            "positive_fraction": 0.06140350877192982,
+            "ap": 0.36943177270908356,
+            "roc_auc": 0.9185580774365821
+          },
+          "gt_600s": {
+            "posts": 643,
+            "positives": 148,
+            "positive_fraction": 0.2301710730948678,
+            "ap": 0.8917807957093686,
+            "roc_auc": 0.9565520065520066
+          }
+        }
+      },
+      "test": {
+        "posts": 874,
+        "positives": 210,
+        "positive_fraction": 0.2402745995423341,
+        "ap": 0.8667737504945199,
+        "roc_auc": 0.9379733218588641,
+        "by_duration": {
+          "le_60s": {
+            "posts": 190,
+            "positives": 47,
+            "positive_fraction": 0.24736842105263157,
+            "ap": 0.6396790218050727,
+            "roc_auc": 0.8013688439220354
+          },
+          "61_to_600s": {
+            "posts": 101,
+            "positives": 9,
+            "positive_fraction": 0.0891089108910891,
+            "ap": 0.47766585266585265,
+            "roc_auc": 0.8538647342995169
+          },
+          "gt_600s": {
+            "posts": 583,
+            "positives": 154,
+            "positive_fraction": 0.2641509433962264,
+            "ap": 0.9285593193749775,
+            "roc_auc": 0.9689401507583326
+          }
+        }
+      }
+    },
+    "NL_BI": {
+      "fit_seconds": 22.421,
+      "features": 524,
+      "n_iter": 200,
+      "train": {
+        "posts": 4482,
+        "positives": 1121,
+        "positive_fraction": 0.250111557340473,
+        "ap": 1.0,
+        "roc_auc": 1.0,
+        "by_duration": {
+          "le_60s": {
+            "posts": 967,
+            "positives": 301,
+            "positive_fraction": 0.3112719751809721,
+            "ap": 1.0,
+            "roc_auc": 1.0
+          },
+          "61_to_600s": {
+            "posts": 571,
+            "positives": 68,
+            "positive_fraction": 0.1190893169877408,
+            "ap": 1.0,
+            "roc_auc": 1.0
+          },
+          "gt_600s": {
+            "posts": 2944,
+            "positives": 752,
+            "positive_fraction": 0.2554347826086957,
+            "ap": 1.0,
+            "roc_auc": 1.0
+          }
+        }
+      },
+      "validation": {
+        "posts": 930,
+        "positives": 210,
+        "positive_fraction": 0.22580645161290322,
+        "ap": 0.7118656153372747,
+        "roc_auc": 0.8783068783068784,
+        "by_duration": {
+          "le_60s": {
+            "posts": 173,
+            "positives": 55,
+            "positive_fraction": 0.3179190751445087,
+            "ap": 0.5723527864863507,
+            "roc_auc": 0.7394453004622495
+          },
+          "61_to_600s": {
+            "posts": 114,
+            "positives": 7,
+            "positive_fraction": 0.06140350877192982,
+            "ap": 0.1704354093058412,
+            "roc_auc": 0.6902536715620828
+          },
+          "gt_600s": {
+            "posts": 643,
+            "positives": 148,
+            "positive_fraction": 0.2301710730948678,
+            "ap": 0.7755451295007587,
+            "roc_auc": 0.9142642642642643
+          }
+        }
+      },
+      "test": {
+        "posts": 874,
+        "positives": 210,
+        "positive_fraction": 0.2402745995423341,
+        "ap": 0.7788441500272629,
+        "roc_auc": 0.8809954102122776,
+        "by_duration": {
+          "le_60s": {
+            "posts": 190,
+            "positives": 47,
+            "positive_fraction": 0.24736842105263157,
+            "ap": 0.47619857232900475,
+            "roc_auc": 0.7382829936021426
+          },
+          "61_to_600s": {
+            "posts": 101,
+            "positives": 9,
+            "positive_fraction": 0.0891089108910891,
+            "ap": 0.16198772487894725,
+            "roc_auc": 0.6932367149758454
+          },
+          "gt_600s": {
+            "posts": 583,
+            "positives": 154,
+            "positive_fraction": 0.2641509433962264,
+            "ap": 0.8743811443210111,
+            "roc_auc": 0.9219568310477401
+          }
+        }
+      }
+    },
+    "NL_BTI": {
+      "fit_seconds": 25.875,
+      "features": 595,
+      "n_iter": 200,
+      "train": {
+        "posts": 4482,
+        "positives": 1121,
+        "positive_fraction": 0.250111557340473,
+        "ap": 1.0,
+        "roc_auc": 1.0,
+        "by_duration": {
+          "le_60s": {
+            "posts": 967,
+            "positives": 301,
+            "positive_fraction": 0.3112719751809721,
+            "ap": 1.0,
+            "roc_auc": 1.0
+          },
+          "61_to_600s": {
+            "posts": 571,
+            "positives": 68,
+            "positive_fraction": 0.1190893169877408,
+            "ap": 1.0,
+            "roc_auc": 1.0
+          },
+          "gt_600s": {
+            "posts": 2944,
+            "positives": 752,
+            "positive_fraction": 0.2554347826086957,
+            "ap": 1.0,
+            "roc_auc": 1.0
+          }
+        }
+      },
+      "validation": {
+        "posts": 930,
+        "positives": 210,
+        "positive_fraction": 0.22580645161290322,
+        "ap": 0.8091806071215588,
+        "roc_auc": 0.9190410052910052,
+        "by_duration": {
+          "le_60s": {
+            "posts": 173,
+            "positives": 55,
+            "positive_fraction": 0.3179190751445087,
+            "ap": 0.6025058231341156,
+            "roc_auc": 0.7563944530046225
+          },
+          "61_to_600s": {
+            "posts": 114,
+            "positives": 7,
+            "positive_fraction": 0.06140350877192982,
+            "ap": 0.3138835175555497,
+            "roc_auc": 0.8651535380507342
+          },
+          "gt_600s": {
+            "posts": 643,
+            "positives": 148,
+            "positive_fraction": 0.2301710730948678,
+            "ap": 0.87985771030202,
+            "roc_auc": 0.9506688506688507
+          }
+        }
+      },
+      "test": {
+        "posts": 874,
+        "positives": 210,
+        "positive_fraction": 0.2402745995423341,
+        "ap": 0.8534581425676323,
+        "roc_auc": 0.922991967871486,
+        "by_duration": {
+          "le_60s": {
+            "posts": 190,
+            "positives": 47,
+            "positive_fraction": 0.24736842105263157,
+            "ap": 0.5749597964510643,
+            "roc_auc": 0.7623865496205923
+          },
+          "61_to_600s": {
+            "posts": 101,
+            "positives": 9,
+            "positive_fraction": 0.0891089108910891,
+            "ap": 0.3426068583918372,
+            "roc_auc": 0.7958937198067633
+          },
+          "gt_600s": {
+            "posts": 583,
+            "positives": 154,
+            "positive_fraction": 0.2641509433962264,
+            "ap": 0.9281984428086042,
+            "roc_auc": 0.960796778978597
+          }
+        }
+      }
+    }
+  },
+  "primary_bootstrap": {
+    "replicates": 1000,
+    "valid": 1000,
+    "invalid": 0,
+    "seed": 20261124,
+    "comparisons": {
+      "R2_form_only_minus_B": {
+        "point": -0.24327219583768,
+        "interval_95": [
+          -0.3075194286489423,
+          -0.18073726534378354
+        ]
+      },
+      "BT_form_minus_B": {
+        "point": 0.05822464300727859,
+        "interval_95": [
+          0.02793632325084297,
+          0.08675021513148132
+        ]
+      },
+      "BT_tfidf_minus_B": {
+        "point": 0.28190593849800405,
+        "interval_95": [
+          0.22169731317907612,
+          0.3416604163546046
+        ]
+      },
+      "BI_minus_B": {
+        "point": 0.10836385358397382,
+        "interval_95": [
+          0.06694277313057327,
+          0.13853185125171713
+        ]
+      },
+      "BTI_minus_BI": {
+        "point": 0.1730909672699722,
+        "interval_95": [
+          0.13177988714293282,
+          0.22049676176387079
+        ]
+      },
+      "BTI_minus_BT_tfidf": {
+        "point": -0.00045111764405803,
+        "interval_95": [
+          -0.00841578746082649,
+          0.006969558337409783
+        ]
+      },
+      "NL_BT_minus_NL_B": {
+        "point": 0.10399958036709755,
+        "interval_95": [
+          0.055888997025501125,
+          0.14613260940546105
+        ]
+      },
+      "NL_BI_minus_NL_B": {
+        "point": 0.016069979899840603,
+        "interval_95": [
+          -0.02181045763940984,
+          0.04836973065805726
+        ]
+      },
+      "NL_BTI_minus_NL_B": {
+        "point": 0.09068397244020998,
+        "interval_95": [
+          0.051317497333191076,
+          0.1296041386646418
+        ]
+      },
+      "NL_BTI_minus_BTI": {
+        "point": -0.007818981005127679,
+        "interval_95": [
+          -0.022450053432664166,
+          0.007940494457826297
+        ]
+      }
+    }
+  },
+  "funnel_tasks": {
+    "impressions_q75": {
+      "test_rows": 874,
+      "test_pos_share": 0.2574370709382151,
+      "models": {
+        "B": {
+          "fit_seconds": 0.016,
+          "features": 12,
+          "iterations": [
+            29
+          ],
+          "warnings": [],
+          "train": {
+            "posts": 4482,
+            "positives": 1121,
+            "positive_fraction": 0.250111557340473,
+            "ap": 0.726196263938311,
+            "roc_auc": 0.8481441236665206,
+            "by_duration": {
+              "le_60s": {
+                "posts": 967,
+                "positives": 33,
+                "positive_fraction": 0.03412616339193381,
+                "ap": 0.03729997651569056,
+                "roc_auc": 0.5503536435013952
+              },
+              "61_to_600s": {
+                "posts": 571,
+                "positives": 82,
+                "positive_fraction": 0.1436077057793345,
+                "ap": 0.2726606783970056,
+                "roc_auc": 0.6966931019003443
+              },
+              "gt_600s": {
+                "posts": 2944,
+                "positives": 1006,
+                "positive_fraction": 0.34171195652173914,
+                "ap": 0.7742795915716022,
+                "roc_auc": 0.8282977573157546
+              }
+            }
+          },
+          "validation": {
+            "posts": 930,
+            "positives": 242,
+            "positive_fraction": 0.26021505376344084,
+            "ap": 0.7214004197970328,
+            "roc_auc": 0.8388639967326543,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 7,
+                "positive_fraction": 0.04046242774566474,
+                "ap": 0.0638899042528906,
+                "roc_auc": 0.6088640275387263
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 15,
+                "positive_fraction": 0.13157894736842105,
+                "ap": 0.4198088171732224,
+                "roc_auc": 0.731986531986532
+              },
+              "gt_600s": {
+                "posts": 643,
+                "positives": 220,
+                "positive_fraction": 0.3421461897356143,
+                "ap": 0.7567414381328911,
+                "roc_auc": 0.816741886954653
+              }
+            }
+          },
+          "test": {
+            "posts": 874,
+            "positives": 225,
+            "positive_fraction": 0.2574370709382151,
+            "ap": 0.7803124271803923,
+            "roc_auc": 0.8780003424071221,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 2,
+                "positive_fraction": 0.010526315789473684,
+                "ap": 0.021897007042253523,
+                "roc_auc": 0.648936170212766
+              },
+              "61_to_600s": {
+                "posts": 101,
+                "positives": 9,
+                "positive_fraction": 0.0891089108910891,
+                "ap": 0.3478420099801986,
+                "roc_auc": 0.8659420289855073
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 214,
+                "positive_fraction": 0.3670668953687822,
+                "ap": 0.8111400712124628,
+                "roc_auc": 0.8363219613504547
+              }
+            }
+          }
+        },
+        "BT_form": {
+          "fit_seconds": 0.0,
+          "features": 19,
+          "iterations": [
+            37
+          ],
+          "warnings": [],
+          "train": {
+            "posts": 4482,
+            "positives": 1121,
+            "positive_fraction": 0.250111557340473,
+            "ap": 0.7463921222124483,
+            "roc_auc": 0.8634855233232324,
+            "by_duration": {
+              "le_60s": {
+                "posts": 967,
+                "positives": 33,
+                "positive_fraction": 0.03412616339193381,
+                "ap": 0.03381982131954917,
+                "roc_auc": 0.461261436636169
+              },
+              "61_to_600s": {
+                "posts": 571,
+                "positives": 82,
+                "positive_fraction": 0.1436077057793345,
+                "ap": 0.26329643613015463,
+                "roc_auc": 0.7117686667664224
+              },
+              "gt_600s": {
+                "posts": 2944,
+                "positives": 1006,
+                "positive_fraction": 0.34171195652173914,
+                "ap": 0.7964609527377058,
+                "roc_auc": 0.8514647409659688
+              }
+            }
+          },
+          "validation": {
+            "posts": 930,
+            "positives": 242,
+            "positive_fraction": 0.26021505376344084,
+            "ap": 0.7667154848606834,
+            "roc_auc": 0.8676604843359601,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 7,
+                "positive_fraction": 0.04046242774566474,
+                "ap": 0.06302638464236043,
+                "roc_auc": 0.4905335628227195
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 15,
+                "positive_fraction": 0.13157894736842105,
+                "ap": 0.48135351941732796,
+                "roc_auc": 0.832996632996633
+              },
+              "gt_600s": {
+                "posts": 643,
+                "positives": 220,
+                "positive_fraction": 0.3421461897356143,
+                "ap": 0.7980934004136341,
+                "roc_auc": 0.8510853212980872
+              }
+            }
+          },
+          "test": {
+            "posts": 874,
+            "positives": 225,
+            "positive_fraction": 0.2574370709382151,
+            "ap": 0.790592464809493,
+            "roc_auc": 0.8887313816127373,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 2,
+                "positive_fraction": 0.010526315789473684,
+                "ap": 0.03796140939597315,
+                "roc_auc": 0.5691489361702128
+              },
+              "61_to_600s": {
+                "posts": 101,
+                "positives": 9,
+                "positive_fraction": 0.0891089108910891,
+                "ap": 0.29309171123795724,
+                "roc_auc": 0.8442028985507246
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 214,
+                "positive_fraction": 0.3670668953687822,
+                "ap": 0.8225413124816271,
+                "roc_auc": 0.8492262492718384
+              }
+            }
+          }
+        },
+        "BT_tfidf": {
+          "fit_seconds": 0.078,
+          "features": 3827,
+          "iterations": [
+            105
+          ],
+          "warnings": [],
+          "train": {
+            "posts": 4482,
+            "positives": 1121,
+            "positive_fraction": 0.250111557340473,
+            "ap": 0.9005365338513166,
+            "roc_auc": 0.957726516655736,
+            "by_duration": {
+              "le_60s": {
+                "posts": 967,
+                "positives": 33,
+                "positive_fraction": 0.03412616339193381,
+                "ap": 0.24787591967161407,
+                "roc_auc": 0.9243722016741288
+              },
+              "61_to_600s": {
+                "posts": 571,
+                "positives": 82,
+                "positive_fraction": 0.1436077057793345,
+                "ap": 0.527957985636871,
+                "roc_auc": 0.8882238515636689
+              },
+              "gt_600s": {
+                "posts": 2944,
+                "positives": 1006,
+                "positive_fraction": 0.34171195652173914,
+                "ap": 0.9310052065522718,
+                "roc_auc": 0.9607268668689617
+              }
+            }
+          },
+          "validation": {
+            "posts": 930,
+            "positives": 242,
+            "positive_fraction": 0.26021505376344084,
+            "ap": 0.8898087702293893,
+            "roc_auc": 0.9456863828560447,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 7,
+                "positive_fraction": 0.04046242774566474,
+                "ap": 0.3505899544439129,
+                "roc_auc": 0.8399311531841652
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 15,
+                "positive_fraction": 0.13157894736842105,
+                "ap": 0.46616712963017326,
+                "roc_auc": 0.8680134680134681
+              },
+              "gt_600s": {
+                "posts": 643,
+                "positives": 220,
+                "positive_fraction": 0.3421461897356143,
+                "ap": 0.9197844950569012,
+                "roc_auc": 0.9487642381259402
+              }
+            }
+          },
+          "test": {
+            "posts": 874,
+            "positives": 225,
+            "positive_fraction": 0.2574370709382151,
+            "ap": 0.8987760404316991,
+            "roc_auc": 0.9509193631227529,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 2,
+                "positive_fraction": 0.010526315789473684,
+                "ap": 0.13392857142857142,
+                "roc_auc": 0.9468085106382979
+              },
+              "61_to_600s": {
+                "posts": 101,
+                "positives": 9,
+                "positive_fraction": 0.0891089108910891,
+                "ap": 0.3323671497584541,
+                "roc_auc": 0.8973429951690821
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 214,
+                "positive_fraction": 0.3670668953687822,
+                "ap": 0.9218545496340361,
+                "roc_auc": 0.9406959957450042
+              }
+            }
+          }
+        },
+        "BI": {
+          "fit_seconds": 0.25,
+          "features": 524,
+          "iterations": [
+            75
+          ],
+          "warnings": [],
+          "train": {
+            "posts": 4482,
+            "positives": 1121,
+            "positive_fraction": 0.250111557340473,
+            "ap": 0.788832491523302,
+            "roc_auc": 0.8943933947698866,
+            "by_duration": {
+              "le_60s": {
+                "posts": 967,
+                "positives": 33,
+                "positive_fraction": 0.03412616339193381,
+                "ap": 0.07167193875862274,
+                "roc_auc": 0.6991434689507494
+              },
+              "61_to_600s": {
+                "posts": 571,
+                "positives": 82,
+                "positive_fraction": 0.1436077057793345,
+                "ap": 0.28532791657501333,
+                "roc_auc": 0.6984138859793506
+              },
+              "gt_600s": {
+                "posts": 2944,
+                "positives": 1006,
+                "positive_fraction": 0.34171195652173914,
+                "ap": 0.8383796519524681,
+                "roc_auc": 0.8965156429842
+              }
+            }
+          },
+          "validation": {
+            "posts": 930,
+            "positives": 242,
+            "positive_fraction": 0.26021505376344084,
+            "ap": 0.762690554773819,
+            "roc_auc": 0.8793544589659812,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 7,
+                "positive_fraction": 0.04046242774566474,
+                "ap": 0.04906857897300553,
+                "roc_auc": 0.5524956970740103
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 15,
+                "positive_fraction": 0.13157894736842105,
+                "ap": 0.33525513220566017,
+                "roc_auc": 0.7057239057239058
+              },
+              "gt_600s": {
+                "posts": 643,
+                "positives": 220,
+                "positive_fraction": 0.3421461897356143,
+                "ap": 0.7999262650688934,
+                "roc_auc": 0.8762196432409198
+              }
+            }
+          },
+          "test": {
+            "posts": 874,
+            "positives": 225,
+            "positive_fraction": 0.2574370709382151,
+            "ap": 0.801397551238003,
+            "roc_auc": 0.8977503852080122,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 2,
+                "positive_fraction": 0.010526315789473684,
+                "ap": 0.014675697865353037,
+                "roc_auc": 0.4787234042553191
+              },
+              "61_to_600s": {
+                "posts": 101,
+                "positives": 9,
+                "positive_fraction": 0.0891089108910891,
+                "ap": 0.37682632507193914,
+                "roc_auc": 0.8925120772946861
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 214,
+                "positive_fraction": 0.3670668953687822,
+                "ap": 0.8307222950846497,
+                "roc_auc": 0.8658536585365855
+              }
+            }
+          }
+        },
+        "BTI": {
+          "fit_seconds": 0.594,
+          "features": 4339,
+          "iterations": [
+            137
+          ],
+          "warnings": [],
+          "train": {
+            "posts": 4482,
+            "positives": 1121,
+            "positive_fraction": 0.250111557340473,
+            "ap": 0.9126317420338987,
+            "roc_auc": 0.963069325667433,
+            "by_duration": {
+              "le_60s": {
+                "posts": 967,
+                "positives": 33,
+                "positive_fraction": 0.03412616339193381,
+                "ap": 0.3190670480805419,
+                "roc_auc": 0.9397832716890533
+              },
+              "61_to_600s": {
+                "posts": 571,
+                "positives": 82,
+                "positive_fraction": 0.1436077057793345,
+                "ap": 0.5636705355941157,
+                "roc_auc": 0.8959050326699586
+              },
+              "gt_600s": {
+                "posts": 2944,
+                "positives": 1006,
+                "positive_fraction": 0.34171195652173914,
+                "ap": 0.9406143777931135,
+                "roc_auc": 0.9658319433245728
+              }
+            }
+          },
+          "validation": {
+            "posts": 930,
+            "positives": 242,
+            "positive_fraction": 0.26021505376344084,
+            "ap": 0.888852077186686,
+            "roc_auc": 0.9461728810301748,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 7,
+                "positive_fraction": 0.04046242774566474,
+                "ap": 0.4576358050551599,
+                "roc_auc": 0.810671256454389
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 15,
+                "positive_fraction": 0.13157894736842105,
+                "ap": 0.432820640633472,
+                "roc_auc": 0.8646464646464647
+              },
+              "gt_600s": {
+                "posts": 643,
+                "positives": 220,
+                "positive_fraction": 0.3421461897356143,
+                "ap": 0.9186243977586546,
+                "roc_auc": 0.9498817966903074
+              }
+            }
+          },
+          "test": {
+            "posts": 874,
+            "positives": 225,
+            "positive_fraction": 0.2574370709382151,
+            "ap": 0.898890192171526,
+            "roc_auc": 0.9505769560006848,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 2,
+                "positive_fraction": 0.010526315789473684,
+                "ap": 0.13596491228070173,
+                "roc_auc": 0.9414893617021276
+              },
+              "61_to_600s": {
+                "posts": 101,
+                "positives": 9,
+                "positive_fraction": 0.0891089108910891,
+                "ap": 0.3514096813009857,
+                "roc_auc": 0.9082125603864735
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 214,
+                "positive_fraction": 0.3670668953687822,
+                "ap": 0.9208551972608418,
+                "roc_auc": 0.9389610718537093
+              }
+            }
+          }
+        },
+        "NL_B": {
+          "fit_seconds": 1.234,
+          "features": 12,
+          "n_iter": 200,
+          "train": {
+            "posts": 4482,
+            "positives": 1121,
+            "positive_fraction": 0.250111557340473,
+            "ap": 0.8548054114064696,
+            "roc_auc": 0.9368413886419791,
+            "by_duration": {
+              "le_60s": {
+                "posts": 967,
+                "positives": 33,
+                "positive_fraction": 0.03412616339193381,
+                "ap": 0.5006983451781549,
+                "roc_auc": 0.9559081175783531
+              },
+              "61_to_600s": {
+                "posts": 571,
+                "positives": 82,
+                "positive_fraction": 0.1436077057793345,
+                "ap": 0.544634037237097,
+                "roc_auc": 0.884894508454287
+              },
+              "gt_600s": {
+                "posts": 2944,
+                "positives": 1006,
+                "positive_fraction": 0.34171195652173914,
+                "ap": 0.8802729327491662,
+                "roc_auc": 0.9238180309269256
+              }
+            }
+          },
+          "validation": {
+            "posts": 930,
+            "positives": 242,
+            "positive_fraction": 0.26021505376344084,
+            "ap": 0.7402667710793076,
+            "roc_auc": 0.8559905343071306,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 7,
+                "positive_fraction": 0.04046242774566474,
+                "ap": 0.0703510504031853,
+                "roc_auc": 0.6807228915662651
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 15,
+                "positive_fraction": 0.13157894736842105,
+                "ap": 0.3088618753546523,
+                "roc_auc": 0.707070707070707
+              },
+              "gt_600s": {
+                "posts": 643,
+                "positives": 220,
+                "positive_fraction": 0.3421461897356143,
+                "ap": 0.780424004551993,
+                "roc_auc": 0.8448742746615088
+              }
+            }
+          },
+          "test": {
+            "posts": 874,
+            "positives": 225,
+            "positive_fraction": 0.2574370709382151,
+            "ap": 0.8129327281000902,
+            "roc_auc": 0.8961479198767335,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 2,
+                "positive_fraction": 0.010526315789473684,
+                "ap": 0.0768321513002364,
+                "roc_auc": 0.8590425531914894
+              },
+              "61_to_600s": {
+                "posts": 101,
+                "positives": 9,
+                "positive_fraction": 0.0891089108910891,
+                "ap": 0.3144028268289329,
+                "roc_auc": 0.8242753623188406
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 214,
+                "positive_fraction": 0.3670668953687822,
+                "ap": 0.8413908249470171,
+                "roc_auc": 0.8672150039257402
+              }
+            }
+          }
+        },
+        "NL_BTI": {
+          "fit_seconds": 25.844,
+          "features": 595,
+          "n_iter": 200,
+          "train": {
+            "posts": 4482,
+            "positives": 1121,
+            "positive_fraction": 0.250111557340473,
+            "ap": 1.0,
+            "roc_auc": 1.0,
+            "by_duration": {
+              "le_60s": {
+                "posts": 967,
+                "positives": 33,
+                "positive_fraction": 0.03412616339193381,
+                "ap": 0.9999999999999998,
+                "roc_auc": 1.0
+              },
+              "61_to_600s": {
+                "posts": 571,
+                "positives": 82,
+                "positive_fraction": 0.1436077057793345,
+                "ap": 1.0,
+                "roc_auc": 1.0
+              },
+              "gt_600s": {
+                "posts": 2944,
+                "positives": 1006,
+                "positive_fraction": 0.34171195652173914,
+                "ap": 1.0,
+                "roc_auc": 1.0
+              }
+            }
+          },
+          "validation": {
+            "posts": 930,
+            "positives": 242,
+            "positive_fraction": 0.26021505376344084,
+            "ap": 0.8874889521257071,
+            "roc_auc": 0.9479627138189506,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 7,
+                "positive_fraction": 0.04046242774566474,
+                "ap": 0.3311041668297545,
+                "roc_auc": 0.8330464716006885
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 15,
+                "positive_fraction": 0.13157894736842105,
+                "ap": 0.4855748728200002,
+                "roc_auc": 0.8781144781144781
+              },
+              "gt_600s": {
+                "posts": 643,
+                "positives": 220,
+                "positive_fraction": 0.3421461897356143,
+                "ap": 0.9154783132173243,
+                "roc_auc": 0.9497528476251881
+              }
+            }
+          },
+          "test": {
+            "posts": 874,
+            "positives": 225,
+            "positive_fraction": 0.2574370709382151,
+            "ap": 0.8952394525549662,
+            "roc_auc": 0.9449888717685327,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 2,
+                "positive_fraction": 0.010526315789473684,
+                "ap": 0.2777777777777778,
+                "roc_auc": 0.9069148936170213
+              },
+              "61_to_600s": {
+                "posts": 101,
+                "positives": 9,
+                "positive_fraction": 0.0891089108910891,
+                "ap": 0.4463624338624339,
+                "roc_auc": 0.929951690821256
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 214,
+                "positive_fraction": 0.3670668953687822,
+                "ap": 0.9121053455253939,
+                "roc_auc": 0.9304637438897755
+              }
+            }
+          }
+        }
+      },
+      "bootstrap": {
+        "replicates": 1000,
+        "valid": 1000,
+        "invalid": 0,
+        "seed": 20261124,
+        "comparisons": {
+          "BT_tfidf_minus_B": {
+            "point": 0.11846361325130683,
+            "interval_95": [
+              0.08728952333997765,
+              0.15264102365491589
+            ]
+          },
+          "BI_minus_B": {
+            "point": 0.02108512405761076,
+            "interval_95": [
+              0.0023757146695571082,
+              0.042132153966249496
+            ]
+          },
+          "BTI_minus_BI": {
+            "point": 0.09749264093352294,
+            "interval_95": [
+              0.07052216416652739,
+              0.12815422500690854
+            ]
+          },
+          "BTI_minus_BT_tfidf": {
+            "point": 0.00011415173982687321,
+            "interval_95": [
+              -0.005489676659143983,
+              0.005419957150354728
+            ]
+          },
+          "NL_BTI_minus_NL_B": {
+            "point": 0.08230672445487597,
+            "interval_95": [
+              0.05034892530196068,
+              0.11422618797331546
+            ]
+          }
+        }
+      }
+    },
+    "ctr_q75_imp1000": {
+      "test_rows": 874,
+      "test_pos_share": 0.2345537757437071,
+      "models": {
+        "B": {
+          "fit_seconds": 0.016,
+          "features": 12,
+          "iterations": [
+            29
+          ],
+          "warnings": [],
+          "train": {
+            "posts": 4480,
+            "positives": 1113,
+            "positive_fraction": 0.2484375,
+            "ap": 0.4031975688386551,
+            "roc_auc": 0.6775578783665037,
+            "by_duration": {
+              "le_60s": {
+                "posts": 967,
+                "positives": 224,
+                "positive_fraction": 0.23164426059979318,
+                "ap": 0.2716009632806583,
+                "roc_auc": 0.5615086041145934
+              },
+              "61_to_600s": {
+                "posts": 570,
+                "positives": 108,
+                "positive_fraction": 0.18947368421052632,
+                "ap": 0.17212731188376656,
+                "roc_auc": 0.4404361071027737
+              },
+              "gt_600s": {
+                "posts": 2943,
+                "positives": 781,
+                "positive_fraction": 0.2653754672103296,
+                "ap": 0.5012625363258674,
+                "roc_auc": 0.7354156475307991
+              }
+            }
+          },
+          "validation": {
+            "posts": 929,
+            "positives": 219,
+            "positive_fraction": 0.2357373519913886,
+            "ap": 0.3841630528277059,
+            "roc_auc": 0.6646408129140138,
+            "by_duration": {
+              "le_60s": {
+                "posts": 172,
+                "positives": 38,
+                "positive_fraction": 0.22093023255813954,
+                "ap": 0.2768647585605057,
+                "roc_auc": 0.4925373134328358
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 18,
+                "positive_fraction": 0.15789473684210525,
+                "ap": 0.15918960668607357,
+                "roc_auc": 0.42881944444444453
+              },
+              "gt_600s": {
+                "posts": 643,
+                "positives": 163,
+                "positive_fraction": 0.2534992223950233,
+                "ap": 0.4628462322600121,
+                "roc_auc": 0.7166155419222904
+              }
+            }
+          },
+          "test": {
+            "posts": 874,
+            "positives": 205,
+            "positive_fraction": 0.2345537757437071,
+            "ap": 0.36406104307972686,
+            "roc_auc": 0.6402347879981042,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 37,
+                "positive_fraction": 0.19473684210526315,
+                "ap": 0.20514362480792808,
+                "roc_auc": 0.5029146793852677
+              },
+              "61_to_600s": {
+                "posts": 101,
+                "positives": 14,
+                "positive_fraction": 0.13861386138613863,
+                "ap": 0.1357441621745551,
+                "roc_auc": 0.4975369458128079
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 154,
+                "positive_fraction": 0.2641509433962264,
+                "ap": 0.46362725867245713,
+                "roc_auc": 0.6828625919535012
+              }
+            }
+          }
+        },
+        "BT_form": {
+          "fit_seconds": 0.0,
+          "features": 19,
+          "iterations": [
+            39
+          ],
+          "warnings": [],
+          "train": {
+            "posts": 4480,
+            "positives": 1113,
+            "positive_fraction": 0.2484375,
+            "ap": 0.4598927143900871,
+            "roc_auc": 0.6829975468789485,
+            "by_duration": {
+              "le_60s": {
+                "posts": 967,
+                "positives": 224,
+                "positive_fraction": 0.23164426059979318,
+                "ap": 0.26826609080647473,
+                "roc_auc": 0.5736697269755817
+              },
+              "61_to_600s": {
+                "posts": 570,
+                "positives": 108,
+                "positive_fraction": 0.18947368421052632,
+                "ap": 0.19366680720420354,
+                "roc_auc": 0.49743466410133075
+              },
+              "gt_600s": {
+                "posts": 2943,
+                "positives": 781,
+                "positive_fraction": 0.2653754672103296,
+                "ap": 0.5352605951066974,
+                "roc_auc": 0.7283852386880361
+              }
+            }
+          },
+          "validation": {
+            "posts": 929,
+            "positives": 219,
+            "positive_fraction": 0.2357373519913886,
+            "ap": 0.46420404792029735,
+            "roc_auc": 0.6933243295388771,
+            "by_duration": {
+              "le_60s": {
+                "posts": 172,
+                "positives": 38,
+                "positive_fraction": 0.22093023255813954,
+                "ap": 0.304775515145599,
+                "roc_auc": 0.5932835820895522
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 18,
+                "positive_fraction": 0.15789473684210525,
+                "ap": 0.22778080768483192,
+                "roc_auc": 0.5231481481481481
+              },
+              "gt_600s": {
+                "posts": 643,
+                "positives": 163,
+                "positive_fraction": 0.2534992223950233,
+                "ap": 0.5187583708094291,
+                "roc_auc": 0.7258052147239263
+              }
+            }
+          },
+          "test": {
+            "posts": 874,
+            "positives": 205,
+            "positive_fraction": 0.2345537757437071,
+            "ap": 0.42267018252144284,
+            "roc_auc": 0.6591709504538991,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 37,
+                "positive_fraction": 0.19473684210526315,
+                "ap": 0.24213459227359216,
+                "roc_auc": 0.5816993464052288
+              },
+              "61_to_600s": {
+                "posts": 101,
+                "positives": 14,
+                "positive_fraction": 0.13861386138613863,
+                "ap": 0.15317622078825,
+                "roc_auc": 0.5303776683087028
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 154,
+                "positive_fraction": 0.2641509433962264,
+                "ap": 0.4847809840719063,
+                "roc_auc": 0.680637544273908
+              }
+            }
+          }
+        },
+        "BT_tfidf": {
+          "fit_seconds": 0.125,
+          "features": 3826,
+          "iterations": [
+            142
+          ],
+          "warnings": [],
+          "train": {
+            "posts": 4480,
+            "positives": 1113,
+            "positive_fraction": 0.2484375,
+            "ap": 0.7324784589733885,
+            "roc_auc": 0.8851574835402328,
+            "by_duration": {
+              "le_60s": {
+                "posts": 967,
+                "positives": 224,
+                "positive_fraction": 0.23164426059979318,
+                "ap": 0.7232240728509072,
+                "roc_auc": 0.8841568929052105
+              },
+              "61_to_600s": {
+                "posts": 570,
+                "positives": 108,
+                "positive_fraction": 0.18947368421052632,
+                "ap": 0.6732471598732576,
+                "roc_auc": 0.8803110469777136
+              },
+              "gt_600s": {
+                "posts": 2943,
+                "positives": 781,
+                "positive_fraction": 0.2653754672103296,
+                "ap": 0.7552998875204069,
+                "roc_auc": 0.8886132369018583
+              }
+            }
+          },
+          "validation": {
+            "posts": 929,
+            "positives": 219,
+            "positive_fraction": 0.2357373519913886,
+            "ap": 0.6635602105868723,
+            "roc_auc": 0.8585503890925459,
+            "by_duration": {
+              "le_60s": {
+                "posts": 172,
+                "positives": 38,
+                "positive_fraction": 0.22093023255813954,
+                "ap": 0.5620292864754732,
+                "roc_auc": 0.8206991358994501
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 18,
+                "positive_fraction": 0.15789473684210525,
+                "ap": 0.5316193430828369,
+                "roc_auc": 0.845486111111111
+              },
+              "gt_600s": {
+                "posts": 643,
+                "positives": 163,
+                "positive_fraction": 0.2534992223950233,
+                "ap": 0.7148375711673062,
+                "roc_auc": 0.8679320040899796
+              }
+            }
+          },
+          "test": {
+            "posts": 874,
+            "positives": 205,
+            "positive_fraction": 0.2345537757437071,
+            "ap": 0.649833678845759,
+            "roc_auc": 0.8221663203179117,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 37,
+                "positive_fraction": 0.19473684210526315,
+                "ap": 0.6109741741014956,
+                "roc_auc": 0.8417240770181947
+              },
+              "61_to_600s": {
+                "posts": 101,
+                "positives": 14,
+                "positive_fraction": 0.13861386138613863,
+                "ap": 0.2773661029292456,
+                "roc_auc": 0.6272577996715928
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 154,
+                "positive_fraction": 0.2641509433962264,
+                "ap": 0.69733307322921,
+                "roc_auc": 0.8345139708776073
+              }
+            }
+          }
+        },
+        "BI": {
+          "fit_seconds": 0.328,
+          "features": 524,
+          "iterations": [
+            100
+          ],
+          "warnings": [],
+          "train": {
+            "posts": 4480,
+            "positives": 1113,
+            "positive_fraction": 0.2484375,
+            "ap": 0.5343265345091185,
+            "roc_auc": 0.7583183432240036,
+            "by_duration": {
+              "le_60s": {
+                "posts": 967,
+                "positives": 224,
+                "positive_fraction": 0.23164426059979318,
+                "ap": 0.44927469156357414,
+                "roc_auc": 0.7403504133820419
+              },
+              "61_to_600s": {
+                "posts": 570,
+                "positives": 108,
+                "positive_fraction": 0.18947368421052632,
+                "ap": 0.2228310539329122,
+                "roc_auc": 0.5616281866281866
+              },
+              "gt_600s": {
+                "posts": 2943,
+                "positives": 781,
+                "positive_fraction": 0.2653754672103296,
+                "ap": 0.6124945119857056,
+                "roc_auc": 0.7941821308813268
+              }
+            }
+          },
+          "validation": {
+            "posts": 929,
+            "positives": 219,
+            "positive_fraction": 0.2357373519913886,
+            "ap": 0.4823995965208736,
+            "roc_auc": 0.7227345810019937,
+            "by_duration": {
+              "le_60s": {
+                "posts": 172,
+                "positives": 38,
+                "positive_fraction": 0.22093023255813954,
+                "ap": 0.3801670536819356,
+                "roc_auc": 0.6270620581304006
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 18,
+                "positive_fraction": 0.15789473684210525,
+                "ap": 0.15890132205284802,
+                "roc_auc": 0.480324074074074
+              },
+              "gt_600s": {
+                "posts": 643,
+                "positives": 163,
+                "positive_fraction": 0.2534992223950233,
+                "ap": 0.5557748701504515,
+                "roc_auc": 0.7683665644171781
+              }
+            }
+          },
+          "test": {
+            "posts": 874,
+            "positives": 205,
+            "positive_fraction": 0.2345537757437071,
+            "ap": 0.4576263536049197,
+            "roc_auc": 0.7061285500747384,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 37,
+                "positive_fraction": 0.19473684210526315,
+                "ap": 0.3557665594350883,
+                "roc_auc": 0.7399752693870341
+              },
+              "61_to_600s": {
+                "posts": 101,
+                "positives": 14,
+                "positive_fraction": 0.13861386138613863,
+                "ap": 0.1825291521496592,
+                "roc_auc": 0.5935960591133005
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 154,
+                "positive_fraction": 0.2641509433962264,
+                "ap": 0.5142036665867461,
+                "roc_auc": 0.7151938970120788
+              }
+            }
+          }
+        },
+        "BTI": {
+          "fit_seconds": 0.719,
+          "features": 4338,
+          "iterations": [
+            167
+          ],
+          "warnings": [],
+          "train": {
+            "posts": 4480,
+            "positives": 1113,
+            "positive_fraction": 0.2484375,
+            "ap": 0.7631791293864468,
+            "roc_auc": 0.9004600702713911,
+            "by_duration": {
+              "le_60s": {
+                "posts": 967,
+                "positives": 224,
+                "positive_fraction": 0.23164426059979318,
+                "ap": 0.7604686849856968,
+                "roc_auc": 0.9026268986733321
+              },
+              "61_to_600s": {
+                "posts": 570,
+                "positives": 108,
+                "positive_fraction": 0.18947368421052632,
+                "ap": 0.7067244695406354,
+                "roc_auc": 0.8968454385121052
+              },
+              "gt_600s": {
+                "posts": 2943,
+                "positives": 781,
+                "positive_fraction": 0.2653754672103296,
+                "ap": 0.7829347156043948,
+                "roc_auc": 0.9024726950552022
+              }
+            }
+          },
+          "validation": {
+            "posts": 929,
+            "positives": 219,
+            "positive_fraction": 0.2357373519913886,
+            "ap": 0.6788762527863303,
+            "roc_auc": 0.8606148305357257,
+            "by_duration": {
+              "le_60s": {
+                "posts": 172,
+                "positives": 38,
+                "positive_fraction": 0.22093023255813954,
+                "ap": 0.6031219249079807,
+                "roc_auc": 0.8191280439905735
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 18,
+                "positive_fraction": 0.15789473684210525,
+                "ap": 0.5039075634574396,
+                "roc_auc": 0.8576388888888888
+              },
+              "gt_600s": {
+                "posts": 643,
+                "positives": 163,
+                "positive_fraction": 0.2534992223950233,
+                "ap": 0.7244091782925155,
+                "roc_auc": 0.8719325153374233
+              }
+            }
+          },
+          "test": {
+            "posts": 874,
+            "positives": 205,
+            "positive_fraction": 0.2345537757437071,
+            "ap": 0.6746588421943134,
+            "roc_auc": 0.836042145174815,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 37,
+                "positive_fraction": 0.19473684210526315,
+                "ap": 0.672674772587372,
+                "roc_auc": 0.8717541070482248
+              },
+              "61_to_600s": {
+                "posts": 101,
+                "positives": 14,
+                "positive_fraction": 0.13861386138613863,
+                "ap": 0.3287550622039562,
+                "roc_auc": 0.6814449917898194
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 154,
+                "positive_fraction": 0.2641509433962264,
+                "ap": 0.7140946435377417,
+                "roc_auc": 0.8413102049465686
+              }
+            }
+          }
+        },
+        "NL_B": {
+          "fit_seconds": 1.234,
+          "features": 12,
+          "n_iter": 200,
+          "train": {
+            "posts": 4480,
+            "positives": 1113,
+            "positive_fraction": 0.2484375,
+            "ap": 0.6724382259830152,
+            "roc_auc": 0.84289538197894,
+            "by_duration": {
+              "le_60s": {
+                "posts": 967,
+                "positives": 224,
+                "positive_fraction": 0.23164426059979318,
+                "ap": 0.5135144804184261,
+                "roc_auc": 0.7557140453758893
+              },
+              "61_to_600s": {
+                "posts": 570,
+                "positives": 108,
+                "positive_fraction": 0.18947368421052632,
+                "ap": 0.5618908891497499,
+                "roc_auc": 0.8294151835818502
+              },
+              "gt_600s": {
+                "posts": 2943,
+                "positives": 781,
+                "positive_fraction": 0.2653754672103296,
+                "ap": 0.7311735593743323,
+                "roc_auc": 0.8673775052975323
+              }
+            }
+          },
+          "validation": {
+            "posts": 929,
+            "positives": 219,
+            "positive_fraction": 0.2357373519913886,
+            "ap": 0.49415371146659126,
+            "roc_auc": 0.6907164447874461,
+            "by_duration": {
+              "le_60s": {
+                "posts": 172,
+                "positives": 38,
+                "positive_fraction": 0.22093023255813954,
+                "ap": 0.2733308269361273,
+                "roc_auc": 0.5275923016496464
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 18,
+                "positive_fraction": 0.15789473684210525,
+                "ap": 0.29241196106824296,
+                "roc_auc": 0.6365740740740741
+              },
+              "gt_600s": {
+                "posts": 643,
+                "positives": 163,
+                "positive_fraction": 0.2534992223950233,
+                "ap": 0.5576166168167749,
+                "roc_auc": 0.7287832310838445
+              }
+            }
+          },
+          "test": {
+            "posts": 874,
+            "positives": 205,
+            "positive_fraction": 0.2345537757437071,
+            "ap": 0.45069867248076106,
+            "roc_auc": 0.7122242881621641,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 37,
+                "positive_fraction": 0.19473684210526315,
+                "ap": 0.36900953630960487,
+                "roc_auc": 0.606253312135665
+              },
+              "61_to_600s": {
+                "posts": 101,
+                "positives": 14,
+                "positive_fraction": 0.13861386138613863,
+                "ap": 0.448865524209056,
+                "roc_auc": 0.7142857142857143
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 154,
+                "positive_fraction": 0.2641509433962264,
+                "ap": 0.4864474952683284,
+                "roc_auc": 0.7305194805194806
+              }
+            }
+          }
+        },
+        "NL_BTI": {
+          "fit_seconds": 26.203,
+          "features": 595,
+          "n_iter": 200,
+          "train": {
+            "posts": 4480,
+            "positives": 1113,
+            "positive_fraction": 0.2484375,
+            "ap": 0.999995960098697,
+            "roc_auc": 0.9999986657668598,
+            "by_duration": {
+              "le_60s": {
+                "posts": 967,
+                "positives": 224,
+                "positive_fraction": 0.23164426059979318,
+                "ap": 0.9999999999999999,
+                "roc_auc": 1.0
+              },
+              "61_to_600s": {
+                "posts": 570,
+                "positives": 108,
+                "positive_fraction": 0.18947368421052632,
+                "ap": 1.0,
+                "roc_auc": 1.0
+              },
+              "gt_600s": {
+                "posts": 2943,
+                "positives": 781,
+                "positive_fraction": 0.2653754672103296,
+                "ap": 0.9999917922183318,
+                "roc_auc": 0.9999970388304091
+              }
+            }
+          },
+          "validation": {
+            "posts": 929,
+            "positives": 219,
+            "positive_fraction": 0.2357373519913886,
+            "ap": 0.7069070036837105,
+            "roc_auc": 0.8645700688147148,
+            "by_duration": {
+              "le_60s": {
+                "posts": 172,
+                "positives": 38,
+                "positive_fraction": 0.22093023255813954,
+                "ap": 0.6780082246332313,
+                "roc_auc": 0.8483896307934014
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 18,
+                "positive_fraction": 0.15789473684210525,
+                "ap": 0.5229964441531196,
+                "roc_auc": 0.8466435185185185
+              },
+              "gt_600s": {
+                "posts": 643,
+                "positives": 163,
+                "positive_fraction": 0.2534992223950233,
+                "ap": 0.7369761453220064,
+                "roc_auc": 0.8706160531697341
+              }
+            }
+          },
+          "test": {
+            "posts": 874,
+            "positives": 205,
+            "positive_fraction": 0.2345537757437071,
+            "ap": 0.6745653225478523,
+            "roc_auc": 0.831528674031135,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 37,
+                "positive_fraction": 0.19473684210526315,
+                "ap": 0.5824386336357882,
+                "roc_auc": 0.8235294117647058
+              },
+              "61_to_600s": {
+                "posts": 101,
+                "positives": 14,
+                "positive_fraction": 0.13861386138613863,
+                "ap": 0.34644523612245304,
+                "roc_auc": 0.6954022988505748
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 154,
+                "positive_fraction": 0.2641509433962264,
+                "ap": 0.7220006253444986,
+                "roc_auc": 0.8424151605969787
+              }
+            }
+          }
+        }
+      },
+      "bootstrap": {
+        "replicates": 1000,
+        "valid": 1000,
+        "invalid": 0,
+        "seed": 20261124,
+        "comparisons": {
+          "BT_tfidf_minus_B": {
+            "point": 0.2857726357660322,
+            "interval_95": [
+              0.22394234021810935,
+              0.3333023941556894
+            ]
+          },
+          "BI_minus_B": {
+            "point": 0.09356531052519285,
+            "interval_95": [
+              0.046725487197552776,
+              0.13659589837329825
+            ]
+          },
+          "BTI_minus_BI": {
+            "point": 0.21703248858939367,
+            "interval_95": [
+              0.16569451327901188,
+              0.26229779552645927
+            ]
+          },
+          "BTI_minus_BT_tfidf": {
+            "point": 0.024825163348554335,
+            "interval_95": [
+              0.010120716408651415,
+              0.04125521511393877
+            ]
+          },
+          "NL_BTI_minus_NL_B": {
+            "point": 0.22386665006709122,
+            "interval_95": [
+              0.1581412417385038,
+              0.27958322148743875
+            ]
+          }
+        }
+      }
+    },
+    "subscribers_gained_q75": {
+      "test_rows": 874,
+      "test_pos_share": 0.2299771167048055,
+      "models": {
+        "B": {
+          "fit_seconds": 0.0,
+          "features": 12,
+          "iterations": [
+            28
+          ],
+          "warnings": [],
+          "train": {
+            "posts": 4482,
+            "positives": 1008,
+            "positive_fraction": 0.2248995983935743,
+            "ap": 0.6014810448619844,
+            "roc_auc": 0.7955972256490391,
+            "by_duration": {
+              "le_60s": {
+                "posts": 967,
+                "positives": 72,
+                "positive_fraction": 0.07445708376421924,
+                "ap": 0.15899163874099637,
+                "roc_auc": 0.7080927995034141
+              },
+              "61_to_600s": {
+                "posts": 571,
+                "positives": 127,
+                "positive_fraction": 0.2224168126094571,
+                "ap": 0.4444885345654871,
+                "roc_auc": 0.7608711073278002
+              },
+              "gt_600s": {
+                "posts": 2944,
+                "positives": 809,
+                "positive_fraction": 0.2747961956521739,
+                "ap": 0.6547051411674205,
+                "roc_auc": 0.7918959133634204
+              }
+            }
+          },
+          "validation": {
+            "posts": 930,
+            "positives": 200,
+            "positive_fraction": 0.21505376344086022,
+            "ap": 0.5555131363090068,
+            "roc_auc": 0.775917808219178,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 14,
+                "positive_fraction": 0.08092485549132948,
+                "ap": 0.3613097384526698,
+                "roc_auc": 0.8164869721473496
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 25,
+                "positive_fraction": 0.21929824561403508,
+                "ap": 0.5050688274719366,
+                "roc_auc": 0.7761797752808988
+              },
+              "gt_600s": {
+                "posts": 643,
+                "positives": 161,
+                "positive_fraction": 0.25038880248833595,
+                "ap": 0.5939921168902542,
+                "roc_auc": 0.7723834437256771
+              }
+            }
+          },
+          "test": {
+            "posts": 874,
+            "positives": 201,
+            "positive_fraction": 0.2299771167048055,
+            "ap": 0.6887811201793809,
+            "roc_auc": 0.8251535783193986,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 15,
+                "positive_fraction": 0.07894736842105263,
+                "ap": 0.17673506575254955,
+                "roc_auc": 0.7733333333333334
+              },
+              "61_to_600s": {
+                "posts": 101,
+                "positives": 17,
+                "positive_fraction": 0.16831683168316833,
+                "ap": 0.4692839715046859,
+                "roc_auc": 0.8277310924369747
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 169,
+                "positive_fraction": 0.28987993138936535,
+                "ap": 0.7517649543111203,
+                "roc_auc": 0.8317325558128233
+              }
+            }
+          }
+        },
+        "BT_form": {
+          "fit_seconds": 0.0,
+          "features": 19,
+          "iterations": [
+            37
+          ],
+          "warnings": [],
+          "train": {
+            "posts": 4482,
+            "positives": 1008,
+            "positive_fraction": 0.2248995983935743,
+            "ap": 0.6112295306635991,
+            "roc_auc": 0.8007391644049675,
+            "by_duration": {
+              "le_60s": {
+                "posts": 967,
+                "positives": 72,
+                "positive_fraction": 0.07445708376421924,
+                "ap": 0.1825382630516504,
+                "roc_auc": 0.7031114214773432
+              },
+              "61_to_600s": {
+                "posts": 571,
+                "positives": 127,
+                "positive_fraction": 0.2224168126094571,
+                "ap": 0.4569475189216307,
+                "roc_auc": 0.7618021564871957
+              },
+              "gt_600s": {
+                "posts": 2944,
+                "positives": 809,
+                "positive_fraction": 0.2747961956521739,
+                "ap": 0.6574425277772569,
+                "roc_auc": 0.7926505964804613
+              }
+            }
+          },
+          "validation": {
+            "posts": 930,
+            "positives": 200,
+            "positive_fraction": 0.21505376344086022,
+            "ap": 0.5716697241251839,
+            "roc_auc": 0.7884178082191781,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 14,
+                "positive_fraction": 0.08092485549132948,
+                "ap": 0.46151148789139435,
+                "roc_auc": 0.816711590296496
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 25,
+                "positive_fraction": 0.21929824561403508,
+                "ap": 0.5280864197781526,
+                "roc_auc": 0.8008988764044944
+              },
+              "gt_600s": {
+                "posts": 643,
+                "positives": 161,
+                "positive_fraction": 0.25038880248833595,
+                "ap": 0.6054120440824649,
+                "roc_auc": 0.7776732558439214
+              }
+            }
+          },
+          "test": {
+            "posts": 874,
+            "positives": 201,
+            "positive_fraction": 0.2299771167048055,
+            "ap": 0.6911820172494448,
+            "roc_auc": 0.8251979330686834,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 15,
+                "positive_fraction": 0.07894736842105263,
+                "ap": 0.2550356461846069,
+                "roc_auc": 0.7436190476190477
+              },
+              "61_to_600s": {
+                "posts": 101,
+                "positives": 17,
+                "positive_fraction": 0.16831683168316833,
+                "ap": 0.4410092377414841,
+                "roc_auc": 0.8172268907563025
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 169,
+                "positive_fraction": 0.28987993138936535,
+                "ap": 0.7465693056424548,
+                "roc_auc": 0.8216848183403367
+              }
+            }
+          }
+        },
+        "BT_tfidf": {
+          "fit_seconds": 0.094,
+          "features": 3827,
+          "iterations": [
+            123
+          ],
+          "warnings": [],
+          "train": {
+            "posts": 4482,
+            "positives": 1008,
+            "positive_fraction": 0.2248995983935743,
+            "ap": 0.8030112653217948,
+            "roc_auc": 0.9170538969761767,
+            "by_duration": {
+              "le_60s": {
+                "posts": 967,
+                "positives": 72,
+                "positive_fraction": 0.07445708376421924,
+                "ap": 0.5187747750726648,
+                "roc_auc": 0.8942427063935443
+              },
+              "61_to_600s": {
+                "posts": 571,
+                "positives": 127,
+                "positive_fraction": 0.2224168126094571,
+                "ap": 0.6503687905594696,
+                "roc_auc": 0.8634638575583459
+              },
+              "gt_600s": {
+                "posts": 2944,
+                "positives": 809,
+                "positive_fraction": 0.2747961956521739,
+                "ap": 0.8424336911048296,
+                "roc_auc": 0.9207643518612331
+              }
+            }
+          },
+          "validation": {
+            "posts": 930,
+            "positives": 200,
+            "positive_fraction": 0.21505376344086022,
+            "ap": 0.711731561894366,
+            "roc_auc": 0.885082191780822,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 14,
+                "positive_fraction": 0.08092485549132948,
+                "ap": 0.6159199350209965,
+                "roc_auc": 0.8733153638814016
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 25,
+                "positive_fraction": 0.21929824561403508,
+                "ap": 0.4647646805518488,
+                "roc_auc": 0.7734831460674156
+              },
+              "gt_600s": {
+                "posts": 643,
+                "positives": 161,
+                "positive_fraction": 0.25038880248833595,
+                "ap": 0.7566936315029895,
+                "roc_auc": 0.8904409680162882
+              }
+            }
+          },
+          "test": {
+            "posts": 874,
+            "positives": 201,
+            "positive_fraction": 0.2299771167048055,
+            "ap": 0.8070856850374397,
+            "roc_auc": 0.9041198169627346,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 15,
+                "positive_fraction": 0.07894736842105263,
+                "ap": 0.30459538060641,
+                "roc_auc": 0.8156190476190477
+              },
+              "61_to_600s": {
+                "posts": 101,
+                "positives": 17,
+                "positive_fraction": 0.16831683168316833,
+                "ap": 0.5592603688636004,
+                "roc_auc": 0.8270308123249299
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 169,
+                "positive_fraction": 0.28987993138936535,
+                "ap": 0.8611770572869925,
+                "roc_auc": 0.9189749306806163
+              }
+            }
+          }
+        },
+        "BI": {
+          "fit_seconds": 0.281,
+          "features": 524,
+          "iterations": [
+            87
+          ],
+          "warnings": [],
+          "train": {
+            "posts": 4482,
+            "positives": 1008,
+            "positive_fraction": 0.2248995983935743,
+            "ap": 0.6650603519874275,
+            "roc_auc": 0.8397072127642076,
+            "by_duration": {
+              "le_60s": {
+                "posts": 967,
+                "positives": 72,
+                "positive_fraction": 0.07445708376421924,
+                "ap": 0.21826631558517706,
+                "roc_auc": 0.7666356300434513
+              },
+              "61_to_600s": {
+                "posts": 571,
+                "positives": 127,
+                "positive_fraction": 0.2224168126094571,
+                "ap": 0.5075402117772118,
+                "roc_auc": 0.777576789387813
+              },
+              "gt_600s": {
+                "posts": 2944,
+                "positives": 809,
+                "positive_fraction": 0.2747961956521739,
+                "ap": 0.7221866680403402,
+                "roc_auc": 0.8491814858022886
+              }
+            }
+          },
+          "validation": {
+            "posts": 930,
+            "positives": 200,
+            "positive_fraction": 0.21505376344086022,
+            "ap": 0.593463381823803,
+            "roc_auc": 0.8116575342465754,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 14,
+                "positive_fraction": 0.08092485549132948,
+                "ap": 0.16349090922493945,
+                "roc_auc": 0.6657681940700808
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 25,
+                "positive_fraction": 0.21929824561403508,
+                "ap": 0.4402995438981653,
+                "roc_auc": 0.7685393258426966
+              },
+              "gt_600s": {
+                "posts": 643,
+                "positives": 161,
+                "positive_fraction": 0.25038880248833595,
+                "ap": 0.6438254646400412,
+                "roc_auc": 0.8252622355093941
+              }
+            }
+          },
+          "test": {
+            "posts": 874,
+            "positives": 201,
+            "positive_fraction": 0.2299771167048055,
+            "ap": 0.7022678735689609,
+            "roc_auc": 0.8460668426071722,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 15,
+                "positive_fraction": 0.07894736842105263,
+                "ap": 0.14959940732590155,
+                "roc_auc": 0.7504761904761905
+              },
+              "61_to_600s": {
+                "posts": 101,
+                "positives": 17,
+                "positive_fraction": 0.16831683168316833,
+                "ap": 0.4224031531749102,
+                "roc_auc": 0.8200280112044818
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 169,
+                "positive_fraction": 0.28987993138936535,
+                "ap": 0.7620782858160452,
+                "roc_auc": 0.8566303633193266
+              }
+            }
+          }
+        },
+        "BTI": {
+          "fit_seconds": 0.641,
+          "features": 4339,
+          "iterations": [
+            148
+          ],
+          "warnings": [],
+          "train": {
+            "posts": 4482,
+            "positives": 1008,
+            "positive_fraction": 0.2248995983935743,
+            "ap": 0.8223227221067122,
+            "roc_auc": 0.9254741572314976,
+            "by_duration": {
+              "le_60s": {
+                "posts": 967,
+                "positives": 72,
+                "positive_fraction": 0.07445708376421924,
+                "ap": 0.5415834027340433,
+                "roc_auc": 0.9072625698324022
+              },
+              "61_to_600s": {
+                "posts": 571,
+                "positives": 127,
+                "positive_fraction": 0.2224168126094571,
+                "ap": 0.6981239515417093,
+                "roc_auc": 0.8806128963609279
+              },
+              "gt_600s": {
+                "posts": 2944,
+                "positives": 809,
+                "positive_fraction": 0.2747961956521739,
+                "ap": 0.8592510117782661,
+                "roc_auc": 0.9288640962474272
+              }
+            }
+          },
+          "validation": {
+            "posts": 930,
+            "positives": 200,
+            "positive_fraction": 0.21505376344086022,
+            "ap": 0.710691760912338,
+            "roc_auc": 0.8869726027397261,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 14,
+                "positive_fraction": 0.08092485549132948,
+                "ap": 0.6289237564237564,
+                "roc_auc": 0.8679245283018868
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 25,
+                "positive_fraction": 0.21929824561403508,
+                "ap": 0.46225620967248005,
+                "roc_auc": 0.7761797752808989
+              },
+              "gt_600s": {
+                "posts": 643,
+                "positives": 161,
+                "positive_fraction": 0.25038880248833595,
+                "ap": 0.7563476479098861,
+                "roc_auc": 0.8926574057369656
+              }
+            }
+          },
+          "test": {
+            "posts": 874,
+            "positives": 201,
+            "positive_fraction": 0.2299771167048055,
+            "ap": 0.8034410299061078,
+            "roc_auc": 0.903461888181677,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 15,
+                "positive_fraction": 0.07894736842105263,
+                "ap": 0.26123297694740144,
+                "roc_auc": 0.8175238095238095
+              },
+              "61_to_600s": {
+                "posts": 101,
+                "positives": 17,
+                "positive_fraction": 0.16831683168316833,
+                "ap": 0.5441823359923276,
+                "roc_auc": 0.8270308123249299
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 169,
+                "positive_fraction": 0.28987993138936535,
+                "ap": 0.8575460774065091,
+                "roc_auc": 0.9176742989452019
+              }
+            }
+          }
+        },
+        "NL_B": {
+          "fit_seconds": 1.281,
+          "features": 12,
+          "n_iter": 200,
+          "train": {
+            "posts": 4482,
+            "positives": 1008,
+            "positive_fraction": 0.2248995983935743,
+            "ap": 0.7632525958014681,
+            "roc_auc": 0.9019920372198006,
+            "by_duration": {
+              "le_60s": {
+                "posts": 967,
+                "positives": 72,
+                "positive_fraction": 0.07445708376421924,
+                "ap": 0.5500776245479102,
+                "roc_auc": 0.9282355679702048
+              },
+              "61_to_600s": {
+                "posts": 571,
+                "positives": 127,
+                "positive_fraction": 0.2224168126094571,
+                "ap": 0.6487984449494923,
+                "roc_auc": 0.864501312335958
+              },
+              "gt_600s": {
+                "posts": 2944,
+                "positives": 809,
+                "positive_fraction": 0.2747961956521739,
+                "ap": 0.7947829542174359,
+                "roc_auc": 0.8926393066294583
+              }
+            }
+          },
+          "validation": {
+            "posts": 930,
+            "positives": 200,
+            "positive_fraction": 0.21505376344086022,
+            "ap": 0.5791214979059108,
+            "roc_auc": 0.7836609589041096,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 14,
+                "positive_fraction": 0.08092485549132948,
+                "ap": 0.28221796432066437,
+                "roc_auc": 0.7432614555256065
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 25,
+                "positive_fraction": 0.21929824561403508,
+                "ap": 0.42284242365188973,
+                "roc_auc": 0.7343820224719102
+              },
+              "gt_600s": {
+                "posts": 643,
+                "positives": 161,
+                "positive_fraction": 0.25038880248833595,
+                "ap": 0.6210771212434438,
+                "roc_auc": 0.776307311667225
+              }
+            }
+          },
+          "test": {
+            "posts": 874,
+            "positives": 201,
+            "positive_fraction": 0.2299771167048055,
+            "ap": 0.7115465412878427,
+            "roc_auc": 0.8477966778292785,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 15,
+                "positive_fraction": 0.07894736842105263,
+                "ap": 0.2705988787748126,
+                "roc_auc": 0.8070476190476191
+              },
+              "61_to_600s": {
+                "posts": 101,
+                "positives": 17,
+                "positive_fraction": 0.16831683168316833,
+                "ap": 0.47597112615719084,
+                "roc_auc": 0.8263305322128851
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 169,
+                "positive_fraction": 0.28987993138936535,
+                "ap": 0.7595892075064585,
+                "roc_auc": 0.8427593402509792
+              }
+            }
+          }
+        },
+        "NL_BTI": {
+          "fit_seconds": 26.234,
+          "features": 595,
+          "n_iter": 200,
+          "train": {
+            "posts": 4482,
+            "positives": 1008,
+            "positive_fraction": 0.2248995983935743,
+            "ap": 1.0,
+            "roc_auc": 1.0,
+            "by_duration": {
+              "le_60s": {
+                "posts": 967,
+                "positives": 72,
+                "positive_fraction": 0.07445708376421924,
+                "ap": 0.9999999999999998,
+                "roc_auc": 1.0
+              },
+              "61_to_600s": {
+                "posts": 571,
+                "positives": 127,
+                "positive_fraction": 0.2224168126094571,
+                "ap": 1.0,
+                "roc_auc": 1.0
+              },
+              "gt_600s": {
+                "posts": 2944,
+                "positives": 809,
+                "positive_fraction": 0.2747961956521739,
+                "ap": 1.0,
+                "roc_auc": 1.0
+              }
+            }
+          },
+          "validation": {
+            "posts": 930,
+            "positives": 200,
+            "positive_fraction": 0.21505376344086022,
+            "ap": 0.7273147357397685,
+            "roc_auc": 0.8874383561643835,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 14,
+                "positive_fraction": 0.08092485549132948,
+                "ap": 0.511220569464254,
+                "roc_auc": 0.8450134770889488
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 25,
+                "positive_fraction": 0.21929824561403508,
+                "ap": 0.589880716786456,
+                "roc_auc": 0.8310112359550562
+              },
+              "gt_600s": {
+                "posts": 643,
+                "positives": 161,
+                "positive_fraction": 0.25038880248833595,
+                "ap": 0.765106106921329,
+                "roc_auc": 0.8906213757377388
+              }
+            }
+          },
+          "test": {
+            "posts": 874,
+            "positives": 201,
+            "positive_fraction": 0.2299771167048055,
+            "ap": 0.793308623033618,
+            "roc_auc": 0.899876545947824,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 15,
+                "positive_fraction": 0.07894736842105263,
+                "ap": 0.34026735815225945,
+                "roc_auc": 0.8342857142857143
+              },
+              "61_to_600s": {
+                "posts": 101,
+                "positives": 17,
+                "positive_fraction": 0.16831683168316833,
+                "ap": 0.5549609404475017,
+                "roc_auc": 0.8417366946778712
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 169,
+                "positive_fraction": 0.28987993138936535,
+                "ap": 0.8390986751734414,
+                "roc_auc": 0.9062830517680016
+              }
+            }
+          }
+        }
+      },
+      "bootstrap": {
+        "replicates": 1000,
+        "valid": 1000,
+        "invalid": 0,
+        "seed": 20261124,
+        "comparisons": {
+          "BT_tfidf_minus_B": {
+            "point": 0.11830456485805885,
+            "interval_95": [
+              0.07963622704788742,
+              0.1599864690879408
+            ]
+          },
+          "BI_minus_B": {
+            "point": 0.013486753389580053,
+            "interval_95": [
+              -0.005557354655385321,
+              0.03324734869375675
+            ]
+          },
+          "BTI_minus_BI": {
+            "point": 0.10117315633714685,
+            "interval_95": [
+              0.06456434047400356,
+              0.1388887872373888
+            ]
+          },
+          "BTI_minus_BT_tfidf": {
+            "point": -0.003644655131331942,
+            "interval_95": [
+              -0.014793346641111094,
+              0.004579829904503119
+            ]
+          },
+          "NL_BTI_minus_NL_B": {
+            "point": 0.08176208174577537,
+            "interval_95": [
+              0.037244476903907905,
+              0.12461111474751564
+            ]
+          }
+        }
+      }
+    },
+    "retention_q75_by_duration": {
+      "test_rows": 873,
+      "test_pos_share": 0.2646048109965636,
+      "models": {
+        "B": {
+          "fit_seconds": 0.0,
+          "features": 12,
+          "iterations": [
+            32
+          ],
+          "warnings": [],
+          "train": {
+            "posts": 4476,
+            "positives": 1118,
+            "positive_fraction": 0.24977658623771223,
+            "ap": 0.476332972768281,
+            "roc_auc": 0.70521748186852,
+            "by_duration": {
+              "le_60s": {
+                "posts": 966,
+                "positives": 242,
+                "positive_fraction": 0.2505175983436853,
+                "ap": 0.403197167435906,
+                "roc_auc": 0.6843209214191132
+              },
+              "61_to_600s": {
+                "posts": 569,
+                "positives": 142,
+                "positive_fraction": 0.24956063268892795,
+                "ap": 0.7243247540096145,
+                "roc_auc": 0.908063132895735
+              },
+              "gt_600s": {
+                "posts": 2941,
+                "positives": 734,
+                "positive_fraction": 0.2495749744984699,
+                "ap": 0.5475165017958954,
+                "roc_auc": 0.7546748702728129
+              }
+            }
+          },
+          "validation": {
+            "posts": 929,
+            "positives": 259,
+            "positive_fraction": 0.27879440258342303,
+            "ap": 0.49124041750942543,
+            "roc_auc": 0.6754739814441307,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 36,
+                "positive_fraction": 0.20809248554913296,
+                "ap": 0.5093011162050358,
+                "roc_auc": 0.7471613949716139
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 34,
+                "positive_fraction": 0.2982456140350877,
+                "ap": 0.7962383621478506,
+                "roc_auc": 0.9183823529411764
+              },
+              "gt_600s": {
+                "posts": 642,
+                "positives": 189,
+                "positive_fraction": 0.29439252336448596,
+                "ap": 0.541012432058578,
+                "roc_auc": 0.7365826880175667
+              }
+            }
+          },
+          "test": {
+            "posts": 873,
+            "positives": 231,
+            "positive_fraction": 0.2646048109965636,
+            "ap": 0.4261811399632366,
+            "roc_auc": 0.6614880446656147,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 49,
+                "positive_fraction": 0.2578947368421053,
+                "ap": 0.4800452300400033,
+                "roc_auc": 0.6938775510204082
+              },
+              "61_to_600s": {
+                "posts": 100,
+                "positives": 22,
+                "positive_fraction": 0.22,
+                "ap": 0.628657495044524,
+                "roc_auc": 0.8671328671328672
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 160,
+                "positive_fraction": 0.274442538593482,
+                "ap": 0.506871165141813,
+                "roc_auc": 0.7226802600472814
+              }
+            }
+          }
+        },
+        "BT_form": {
+          "fit_seconds": 0.016,
+          "features": 19,
+          "iterations": [
+            43
+          ],
+          "warnings": [],
+          "train": {
+            "posts": 4476,
+            "positives": 1118,
+            "positive_fraction": 0.24977658623771223,
+            "ap": 0.5350617367856528,
+            "roc_auc": 0.7736186033726098,
+            "by_duration": {
+              "le_60s": {
+                "posts": 966,
+                "positives": 242,
+                "positive_fraction": 0.2505175983436853,
+                "ap": 0.35027841865309817,
+                "roc_auc": 0.6647213597552624
+              },
+              "61_to_600s": {
+                "posts": 569,
+                "positives": 142,
+                "positive_fraction": 0.24956063268892795,
+                "ap": 0.7339006505571637,
+                "roc_auc": 0.9048388692812612
+              },
+              "gt_600s": {
+                "posts": 2941,
+                "positives": 734,
+                "positive_fraction": 0.2495749744984699,
+                "ap": 0.5890518166938787,
+                "roc_auc": 0.7921028459113867
+              }
+            }
+          },
+          "validation": {
+            "posts": 929,
+            "positives": 259,
+            "positive_fraction": 0.27879440258342303,
+            "ap": 0.5297852453073737,
+            "roc_auc": 0.7404713882325822,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 36,
+                "positive_fraction": 0.20809248554913296,
+                "ap": 0.3664083324271211,
+                "roc_auc": 0.6023925385239254
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 34,
+                "positive_fraction": 0.2982456140350877,
+                "ap": 0.7383937982778579,
+                "roc_auc": 0.9018382352941177
+              },
+              "gt_600s": {
+                "posts": 642,
+                "positives": 189,
+                "positive_fraction": 0.29439252336448596,
+                "ap": 0.5704731907247899,
+                "roc_auc": 0.765794176390203
+              }
+            }
+          },
+          "test": {
+            "posts": 873,
+            "positives": 231,
+            "positive_fraction": 0.2646048109965636,
+            "ap": 0.4670155088174881,
+            "roc_auc": 0.7382435840379766,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 49,
+                "positive_fraction": 0.2578947368421053,
+                "ap": 0.40044553675421407,
+                "roc_auc": 0.6932985960341584
+              },
+              "61_to_600s": {
+                "posts": 100,
+                "positives": 22,
+                "positive_fraction": 0.22,
+                "ap": 0.5110692276222053,
+                "roc_auc": 0.8205128205128206
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 160,
+                "positive_fraction": 0.274442538593482,
+                "ap": 0.5420690810855843,
+                "roc_auc": 0.7657210401891252
+              }
+            }
+          }
+        },
+        "BT_tfidf": {
+          "fit_seconds": 0.093,
+          "features": 3824,
+          "iterations": [
+            145
+          ],
+          "warnings": [],
+          "train": {
+            "posts": 4476,
+            "positives": 1118,
+            "positive_fraction": 0.24977658623771223,
+            "ap": 0.7509117991112071,
+            "roc_auc": 0.9060471295951995,
+            "by_duration": {
+              "le_60s": {
+                "posts": 966,
+                "positives": 242,
+                "positive_fraction": 0.2505175983436853,
+                "ap": 0.715177617891093,
+                "roc_auc": 0.8992340532395781
+              },
+              "61_to_600s": {
+                "posts": 569,
+                "positives": 142,
+                "positive_fraction": 0.24956063268892795,
+                "ap": 0.699288174408143,
+                "roc_auc": 0.9220569317544612
+              },
+              "gt_600s": {
+                "posts": 2941,
+                "positives": 734,
+                "positive_fraction": 0.2495749744984699,
+                "ap": 0.8421102076100023,
+                "roc_auc": 0.923183479861575
+              }
+            }
+          },
+          "validation": {
+            "posts": 929,
+            "positives": 259,
+            "positive_fraction": 0.27879440258342303,
+            "ap": 0.7477924653289024,
+            "roc_auc": 0.8825620930098542,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 36,
+                "positive_fraction": 0.20809248554913296,
+                "ap": 0.4699167375722214,
+                "roc_auc": 0.7635847526358475
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 34,
+                "positive_fraction": 0.2982456140350877,
+                "ap": 0.8106179991971219,
+                "roc_auc": 0.925735294117647
+              },
+              "gt_600s": {
+                "posts": 642,
+                "positives": 189,
+                "positive_fraction": 0.29439252336448596,
+                "ap": 0.8434777245104247,
+                "roc_auc": 0.9115129004753728
+              }
+            }
+          },
+          "test": {
+            "posts": 873,
+            "positives": 231,
+            "positive_fraction": 0.2646048109965636,
+            "ap": 0.6381975132243113,
+            "roc_auc": 0.8448031719059756,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 49,
+                "positive_fraction": 0.2578947368421053,
+                "ap": 0.5473032980158694,
+                "roc_auc": 0.7982341872919381
+              },
+              "61_to_600s": {
+                "posts": 100,
+                "positives": 22,
+                "positive_fraction": 0.22,
+                "ap": 0.48933220333880434,
+                "roc_auc": 0.8024475524475525
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 160,
+                "positive_fraction": 0.274442538593482,
+                "ap": 0.7844335252245915,
+                "roc_auc": 0.8831855791962175
+              }
+            }
+          }
+        },
+        "BI": {
+          "fit_seconds": 0.36,
+          "features": 524,
+          "iterations": [
+            115
+          ],
+          "warnings": [],
+          "train": {
+            "posts": 4476,
+            "positives": 1118,
+            "positive_fraction": 0.24977658623771223,
+            "ap": 0.585579083066141,
+            "roc_auc": 0.8140059623189116,
+            "by_duration": {
+              "le_60s": {
+                "posts": 966,
+                "positives": 242,
+                "positive_fraction": 0.2505175983436853,
+                "ap": 0.47932402005349395,
+                "roc_auc": 0.7670197707867221
+              },
+              "61_to_600s": {
+                "posts": 569,
+                "positives": 142,
+                "positive_fraction": 0.24956063268892795,
+                "ap": 0.7348488110514175,
+                "roc_auc": 0.8835801695418412
+              },
+              "gt_600s": {
+                "posts": 2941,
+                "positives": 734,
+                "positive_fraction": 0.2495749744984699,
+                "ap": 0.6676987281378511,
+                "roc_auc": 0.8438718025010833
+              }
+            }
+          },
+          "validation": {
+            "posts": 929,
+            "positives": 259,
+            "positive_fraction": 0.27879440258342303,
+            "ap": 0.588630341468316,
+            "roc_auc": 0.7914251138131735,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 36,
+                "positive_fraction": 0.20809248554913296,
+                "ap": 0.4514146862395768,
+                "roc_auc": 0.7800081103000811
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 34,
+                "positive_fraction": 0.2982456140350877,
+                "ap": 0.7718861520399384,
+                "roc_auc": 0.8849264705882354
+              },
+              "gt_600s": {
+                "posts": 642,
+                "positives": 189,
+                "positive_fraction": 0.29439252336448596,
+                "ap": 0.6406288303670009,
+                "roc_auc": 0.8183771914456242
+              }
+            }
+          },
+          "test": {
+            "posts": 873,
+            "positives": 231,
+            "positive_fraction": 0.2646048109965636,
+            "ap": 0.5096411288328183,
+            "roc_auc": 0.7656201534706207,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 49,
+                "positive_fraction": 0.2578947368421053,
+                "ap": 0.5553065657064855,
+                "roc_auc": 0.7582862932407005
+              },
+              "61_to_600s": {
+                "posts": 100,
+                "positives": 22,
+                "positive_fraction": 0.22,
+                "ap": 0.5275540274361769,
+                "roc_auc": 0.8024475524475524
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 160,
+                "positive_fraction": 0.274442538593482,
+                "ap": 0.5893451646510777,
+                "roc_auc": 0.7972517730496455
+              }
+            }
+          }
+        },
+        "BTI": {
+          "fit_seconds": 0.704,
+          "features": 4336,
+          "iterations": [
+            162
+          ],
+          "warnings": [],
+          "train": {
+            "posts": 4476,
+            "positives": 1118,
+            "positive_fraction": 0.24977658623771223,
+            "ap": 0.7781482656424672,
+            "roc_auc": 0.91806765889484,
+            "by_duration": {
+              "le_60s": {
+                "posts": 966,
+                "positives": 242,
+                "positive_fraction": 0.2505175983436853,
+                "ap": 0.740125571319577,
+                "roc_auc": 0.9126752203095749
+              },
+              "61_to_600s": {
+                "posts": 569,
+                "positives": 142,
+                "positive_fraction": 0.24956063268892795,
+                "ap": 0.7250209587228666,
+                "roc_auc": 0.9247287000692681
+              },
+              "gt_600s": {
+                "posts": 2941,
+                "positives": 734,
+                "positive_fraction": 0.2495749744984699,
+                "ap": 0.8643359860116496,
+                "roc_auc": 0.9341153797244092
+              }
+            }
+          },
+          "validation": {
+            "posts": 929,
+            "positives": 259,
+            "positive_fraction": 0.27879440258342303,
+            "ap": 0.7552998518287741,
+            "roc_auc": 0.892934939203596,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 36,
+                "positive_fraction": 0.20809248554913296,
+                "ap": 0.4944439882193314,
+                "roc_auc": 0.7903487429034874
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 34,
+                "positive_fraction": 0.2982456140350877,
+                "ap": 0.8079865938404154,
+                "roc_auc": 0.9172794117647058
+              },
+              "gt_600s": {
+                "posts": 642,
+                "positives": 189,
+                "positive_fraction": 0.29439252336448596,
+                "ap": 0.8520971800158362,
+                "roc_auc": 0.9195136479904691
+              }
+            }
+          },
+          "test": {
+            "posts": 873,
+            "positives": 231,
+            "positive_fraction": 0.2646048109965636,
+            "ap": 0.6482706114839853,
+            "roc_auc": 0.8520721231001606,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 49,
+                "positive_fraction": 0.2578947368421053,
+                "ap": 0.6398317967110597,
+                "roc_auc": 0.8118396294688087
+              },
+              "61_to_600s": {
+                "posts": 100,
+                "positives": 22,
+                "positive_fraction": 0.22,
+                "ap": 0.46127723297500856,
+                "roc_auc": 0.7954545454545455
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 160,
+                "positive_fraction": 0.274442538593482,
+                "ap": 0.7767484924429361,
+                "roc_auc": 0.8869089834515367
+              }
+            }
+          }
+        },
+        "NL_B": {
+          "fit_seconds": 1.235,
+          "features": 12,
+          "n_iter": 200,
+          "train": {
+            "posts": 4476,
+            "positives": 1118,
+            "positive_fraction": 0.24977658623771223,
+            "ap": 0.9052509754632986,
+            "roc_auc": 0.9648473833879738,
+            "by_duration": {
+              "le_60s": {
+                "posts": 966,
+                "positives": 242,
+                "positive_fraction": 0.2505175983436853,
+                "ap": 0.7601148577587905,
+                "roc_auc": 0.9009605725765946
+              },
+              "61_to_600s": {
+                "posts": 569,
+                "positives": 142,
+                "positive_fraction": 0.24956063268892795,
+                "ap": 0.8897160253377427,
+                "roc_auc": 0.9578206946597618
+              },
+              "gt_600s": {
+                "posts": 2941,
+                "positives": 734,
+                "positive_fraction": 0.2495749744984699,
+                "ap": 0.9405067391897417,
+                "roc_auc": 0.9794288423384104
+              }
+            }
+          },
+          "validation": {
+            "posts": 929,
+            "positives": 259,
+            "positive_fraction": 0.27879440258342303,
+            "ap": 0.8529416857448248,
+            "roc_auc": 0.9431971417046044,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 36,
+                "positive_fraction": 0.20809248554913296,
+                "ap": 0.6284062944550015,
+                "roc_auc": 0.862124898621249
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 34,
+                "positive_fraction": 0.2982456140350877,
+                "ap": 0.8074769888820231,
+                "roc_auc": 0.9029411764705881
+              },
+              "gt_600s": {
+                "posts": 642,
+                "positives": 189,
+                "positive_fraction": 0.29439252336448596,
+                "ap": 0.8919917867918592,
+                "roc_auc": 0.9598911431141012
+              }
+            }
+          },
+          "test": {
+            "posts": 873,
+            "positives": 231,
+            "positive_fraction": 0.2646048109965636,
+            "ap": 0.7747537594658872,
+            "roc_auc": 0.9199606208952003,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 49,
+                "positive_fraction": 0.2578947368421053,
+                "ap": 0.6821504186823638,
+                "roc_auc": 0.8444058474453612
+              },
+              "61_to_600s": {
+                "posts": 100,
+                "positives": 22,
+                "positive_fraction": 0.22,
+                "ap": 0.5662057052352629,
+                "roc_auc": 0.8648018648018647
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 160,
+                "positive_fraction": 0.274442538593482,
+                "ap": 0.8232276348970058,
+                "roc_auc": 0.9417479314420804
+              }
+            }
+          }
+        },
+        "NL_BTI": {
+          "fit_seconds": 26.094,
+          "features": 595,
+          "n_iter": 200,
+          "train": {
+            "posts": 4476,
+            "positives": 1118,
+            "positive_fraction": 0.24977658623771223,
+            "ap": 1.0,
+            "roc_auc": 1.0,
+            "by_duration": {
+              "le_60s": {
+                "posts": 966,
+                "positives": 242,
+                "positive_fraction": 0.2505175983436853,
+                "ap": 0.9999999999999999,
+                "roc_auc": 1.0
+              },
+              "61_to_600s": {
+                "posts": 569,
+                "positives": 142,
+                "positive_fraction": 0.24956063268892795,
+                "ap": 1.0,
+                "roc_auc": 1.0
+              },
+              "gt_600s": {
+                "posts": 2941,
+                "positives": 734,
+                "positive_fraction": 0.2495749744984699,
+                "ap": 1.0,
+                "roc_auc": 1.0
+              }
+            }
+          },
+          "validation": {
+            "posts": 929,
+            "positives": 259,
+            "positive_fraction": 0.27879440258342303,
+            "ap": 0.9165353634748724,
+            "roc_auc": 0.9628306344724255,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 36,
+                "positive_fraction": 0.20809248554913296,
+                "ap": 0.631683617772921,
+                "roc_auc": 0.8578669910786699
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 34,
+                "positive_fraction": 0.2982456140350877,
+                "ap": 0.8321847776609143,
+                "roc_auc": 0.9231617647058823
+              },
+              "gt_600s": {
+                "posts": 642,
+                "positives": 189,
+                "positive_fraction": 0.29439252336448596,
+                "ap": 0.9564650563341192,
+                "roc_auc": 0.9805879673429342
+              }
+            }
+          },
+          "test": {
+            "posts": 873,
+            "positives": 231,
+            "positive_fraction": 0.2646048109965636,
+            "ap": 0.8633727788150972,
+            "roc_auc": 0.9442826125069116,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 49,
+                "positive_fraction": 0.2578947368421053,
+                "ap": 0.6432286076021206,
+                "roc_auc": 0.8436821537125488
+              },
+              "61_to_600s": {
+                "posts": 100,
+                "positives": 22,
+                "positive_fraction": 0.22,
+                "ap": 0.53658967191923,
+                "roc_auc": 0.8479020979020979
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 160,
+                "positive_fraction": 0.274442538593482,
+                "ap": 0.9280748879188997,
+                "roc_auc": 0.9731973995271868
+              }
+            }
+          }
+        }
+      },
+      "bootstrap": {
+        "replicates": 1000,
+        "valid": 1000,
+        "invalid": 0,
+        "seed": 20261124,
+        "comparisons": {
+          "BT_tfidf_minus_B": {
+            "point": 0.2120163732610747,
+            "interval_95": [
+              0.15996765615138095,
+              0.26176060104237237
+            ]
+          },
+          "BI_minus_B": {
+            "point": 0.08345998886958172,
+            "interval_95": [
+              0.05063606749613731,
+              0.12027300335361378
+            ]
+          },
+          "BTI_minus_BI": {
+            "point": 0.13862948265116704,
+            "interval_95": [
+              0.09504696270680078,
+              0.18079259921712573
+            ]
+          },
+          "BTI_minus_BT_tfidf": {
+            "point": 0.010073098259674063,
+            "interval_95": [
+              -0.01039267444212213,
+              0.030039234796666727
+            ]
+          },
+          "NL_BTI_minus_NL_B": {
+            "point": 0.08861901934921002,
+            "interval_95": [
+              0.04668413269491322,
+              0.1276610100413116
+            ]
+          }
+        }
+      }
+    },
+    "subs_per_1k_views_q75": {
+      "test_rows": 873,
+      "test_pos_share": 0.2508591065292096,
+      "models": {
+        "B": {
+          "fit_seconds": 0.0,
+          "features": 12,
+          "iterations": [
+            24
+          ],
+          "warnings": [],
+          "train": {
+            "posts": 4476,
+            "positives": 1119,
+            "positive_fraction": 0.25,
+            "ap": 0.5098406182416491,
+            "roc_auc": 0.7354308538066058,
+            "by_duration": {
+              "le_60s": {
+                "posts": 966,
+                "positives": 40,
+                "positive_fraction": 0.041407867494824016,
+                "ap": 0.12154874886291023,
+                "roc_auc": 0.5947354211663067
+              },
+              "61_to_600s": {
+                "posts": 569,
+                "positives": 211,
+                "positive_fraction": 0.37082601054481545,
+                "ap": 0.6468417180818702,
+                "roc_auc": 0.7589623765521989
+              },
+              "gt_600s": {
+                "posts": 2941,
+                "positives": 868,
+                "positive_fraction": 0.29513770826249575,
+                "ap": 0.4774272389339157,
+                "roc_auc": 0.6405574414070749
+              }
+            }
+          },
+          "validation": {
+            "posts": 929,
+            "positives": 211,
+            "positive_fraction": 0.2271259418729817,
+            "ap": 0.4859169371287954,
+            "roc_auc": 0.7281086218959987,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 7,
+                "positive_fraction": 0.04046242774566474,
+                "ap": 0.15711543731051297,
+                "roc_auc": 0.7951807228915662
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 44,
+                "positive_fraction": 0.38596491228070173,
+                "ap": 0.6843534464675858,
+                "roc_auc": 0.752922077922078
+              },
+              "gt_600s": {
+                "posts": 642,
+                "positives": 160,
+                "positive_fraction": 0.24922118380062305,
+                "ap": 0.4202067250985796,
+                "roc_auc": 0.6410788381742738
+              }
+            }
+          },
+          "test": {
+            "posts": 873,
+            "positives": 219,
+            "positive_fraction": 0.2508591065292096,
+            "ap": 0.47267265147241466,
+            "roc_auc": 0.7281324619831595,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 9,
+                "positive_fraction": 0.04736842105263158,
+                "ap": 0.11811863712416582,
+                "roc_auc": 0.6534683855125845
+              },
+              "61_to_600s": {
+                "posts": 100,
+                "positives": 30,
+                "positive_fraction": 0.3,
+                "ap": 0.5627182832114567,
+                "roc_auc": 0.7628571428571429
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 180,
+                "positive_fraction": 0.30874785591766724,
+                "ap": 0.4721804989397267,
+                "roc_auc": 0.6334022608216157
+              }
+            }
+          }
+        },
+        "BT_form": {
+          "fit_seconds": 0.016,
+          "features": 19,
+          "iterations": [
+            36
+          ],
+          "warnings": [],
+          "train": {
+            "posts": 4476,
+            "positives": 1119,
+            "positive_fraction": 0.25,
+            "ap": 0.5175661317054382,
+            "roc_auc": 0.7431794580196422,
+            "by_duration": {
+              "le_60s": {
+                "posts": 966,
+                "positives": 40,
+                "positive_fraction": 0.041407867494824016,
+                "ap": 0.11825605048982814,
+                "roc_auc": 0.5713822894168467
+              },
+              "61_to_600s": {
+                "posts": 569,
+                "positives": 211,
+                "positive_fraction": 0.37082601054481545,
+                "ap": 0.6370203008534833,
+                "roc_auc": 0.7639863380020652
+              },
+              "gt_600s": {
+                "posts": 2941,
+                "positives": 868,
+                "positive_fraction": 0.29513770826249575,
+                "ap": 0.4867648741662957,
+                "roc_auc": 0.6522582423567438
+              }
+            }
+          },
+          "validation": {
+            "posts": 929,
+            "positives": 211,
+            "positive_fraction": 0.2271259418729817,
+            "ap": 0.49036948313922035,
+            "roc_auc": 0.7331449920130959,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 7,
+                "positive_fraction": 0.04046242774566474,
+                "ap": 0.17783246165599106,
+                "roc_auc": 0.7736660929432014
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 44,
+                "positive_fraction": 0.38596491228070173,
+                "ap": 0.6758903814936449,
+                "roc_auc": 0.7883116883116883
+              },
+              "gt_600s": {
+                "posts": 642,
+                "positives": 160,
+                "positive_fraction": 0.24922118380062305,
+                "ap": 0.42447067702311875,
+                "roc_auc": 0.6409751037344398
+              }
+            }
+          },
+          "test": {
+            "posts": 873,
+            "positives": 219,
+            "positive_fraction": 0.2508591065292096,
+            "ap": 0.47970444075416296,
+            "roc_auc": 0.7365282839707874,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 9,
+                "positive_fraction": 0.04736842105263158,
+                "ap": 0.11473833795035436,
+                "roc_auc": 0.5862492326580724
+              },
+              "61_to_600s": {
+                "posts": 100,
+                "positives": 30,
+                "positive_fraction": 0.3,
+                "ap": 0.5017667916465613,
+                "roc_auc": 0.7495238095238095
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 180,
+                "positive_fraction": 0.30874785591766724,
+                "ap": 0.4868463247718244,
+                "roc_auc": 0.6502481389578163
+              }
+            }
+          }
+        },
+        "BT_tfidf": {
+          "fit_seconds": 0.094,
+          "features": 3824,
+          "iterations": [
+            130
+          ],
+          "warnings": [],
+          "train": {
+            "posts": 4476,
+            "positives": 1119,
+            "positive_fraction": 0.25,
+            "ap": 0.6410316698854163,
+            "roc_auc": 0.8317846773165218,
+            "by_duration": {
+              "le_60s": {
+                "posts": 966,
+                "positives": 40,
+                "positive_fraction": 0.041407867494824016,
+                "ap": 0.3053097852284237,
+                "roc_auc": 0.8770518358531317
+              },
+              "61_to_600s": {
+                "posts": 569,
+                "positives": 211,
+                "positive_fraction": 0.37082601054481545,
+                "ap": 0.7158740899358975,
+                "roc_auc": 0.8468452964071065
+              },
+              "gt_600s": {
+                "posts": 2941,
+                "positives": 868,
+                "positive_fraction": 0.29513770826249575,
+                "ap": 0.6277464510103511,
+                "roc_auc": 0.7705583750703027
+              }
+            }
+          },
+          "validation": {
+            "posts": 929,
+            "positives": 211,
+            "positive_fraction": 0.2271259418729817,
+            "ap": 0.5230108918952814,
+            "roc_auc": 0.7640958956553883,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 7,
+                "positive_fraction": 0.04046242774566474,
+                "ap": 0.1973647976270061,
+                "roc_auc": 0.7478485370051635
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 44,
+                "positive_fraction": 0.38596491228070173,
+                "ap": 0.6135483108747118,
+                "roc_auc": 0.7516233766233766
+              },
+              "gt_600s": {
+                "posts": 642,
+                "positives": 160,
+                "positive_fraction": 0.24922118380062305,
+                "ap": 0.4944510192119793,
+                "roc_auc": 0.6950985477178424
+              }
+            }
+          },
+          "test": {
+            "posts": 873,
+            "positives": 219,
+            "positive_fraction": 0.2508591065292096,
+            "ap": 0.565543519309855,
+            "roc_auc": 0.7678633767612026,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 9,
+                "positive_fraction": 0.04736842105263158,
+                "ap": 0.13629260422907905,
+                "roc_auc": 0.8170656844689994
+              },
+              "61_to_600s": {
+                "posts": 100,
+                "positives": 30,
+                "positive_fraction": 0.3,
+                "ap": 0.4853781379262924,
+                "roc_auc": 0.7538095238095238
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 180,
+                "positive_fraction": 0.30874785591766724,
+                "ap": 0.5924900361500334,
+                "roc_auc": 0.7001516404742212
+              }
+            }
+          }
+        },
+        "BI": {
+          "fit_seconds": 0.312,
+          "features": 524,
+          "iterations": [
+            87
+          ],
+          "warnings": [],
+          "train": {
+            "posts": 4476,
+            "positives": 1119,
+            "positive_fraction": 0.25,
+            "ap": 0.5653669564851387,
+            "roc_auc": 0.7848724458489498,
+            "by_duration": {
+              "le_60s": {
+                "posts": 966,
+                "positives": 40,
+                "positive_fraction": 0.041407867494824016,
+                "ap": 0.21779857145057044,
+                "roc_auc": 0.7549406047516198
+              },
+              "61_to_600s": {
+                "posts": 569,
+                "positives": 211,
+                "positive_fraction": 0.37082601054481545,
+                "ap": 0.6874777591599095,
+                "roc_auc": 0.7996637453996663
+              },
+              "gt_600s": {
+                "posts": 2941,
+                "positives": 868,
+                "positive_fraction": 0.29513770826249575,
+                "ap": 0.5446804137624117,
+                "roc_auc": 0.7117620448113889
+              }
+            }
+          },
+          "validation": {
+            "posts": 929,
+            "positives": 211,
+            "positive_fraction": 0.2271259418729817,
+            "ap": 0.46956392635417143,
+            "roc_auc": 0.7384849965016039,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 7,
+                "positive_fraction": 0.04046242774566474,
+                "ap": 0.1430403730193194,
+                "roc_auc": 0.7917383820998278
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 44,
+                "positive_fraction": 0.38596491228070173,
+                "ap": 0.6097579044915653,
+                "roc_auc": 0.7461038961038962
+              },
+              "gt_600s": {
+                "posts": 642,
+                "positives": 160,
+                "positive_fraction": 0.24922118380062305,
+                "ap": 0.4198479848243419,
+                "roc_auc": 0.6574429460580913
+              }
+            }
+          },
+          "test": {
+            "posts": 873,
+            "positives": 219,
+            "positive_fraction": 0.2508591065292096,
+            "ap": 0.490568397225135,
+            "roc_auc": 0.7498289416726013,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 9,
+                "positive_fraction": 0.04736842105263158,
+                "ap": 0.10348936284563785,
+                "roc_auc": 0.7495395948434622
+              },
+              "61_to_600s": {
+                "posts": 100,
+                "positives": 30,
+                "positive_fraction": 0.3,
+                "ap": 0.5526321839742413,
+                "roc_auc": 0.7738095238095238
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 180,
+                "positive_fraction": 0.30874785591766724,
+                "ap": 0.49324847560482094,
+                "roc_auc": 0.666735594154949
+              }
+            }
+          }
+        },
+        "BTI": {
+          "fit_seconds": 0.672,
+          "features": 4336,
+          "iterations": [
+            149
+          ],
+          "warnings": [],
+          "train": {
+            "posts": 4476,
+            "positives": 1119,
+            "positive_fraction": 0.25,
+            "ap": 0.6773294960185101,
+            "roc_auc": 0.8522170870998218,
+            "by_duration": {
+              "le_60s": {
+                "posts": 966,
+                "positives": 40,
+                "positive_fraction": 0.041407867494824016,
+                "ap": 0.36677425367326794,
+                "roc_auc": 0.8963012958963283
+              },
+              "61_to_600s": {
+                "posts": 569,
+                "positives": 211,
+                "positive_fraction": 0.37082601054481545,
+                "ap": 0.7514782128803862,
+                "roc_auc": 0.8594879398448463
+              },
+              "gt_600s": {
+                "posts": 2941,
+                "positives": 868,
+                "positive_fraction": 0.29513770826249575,
+                "ap": 0.666678600013874,
+                "roc_auc": 0.8010130246020261
+              }
+            }
+          },
+          "validation": {
+            "posts": 929,
+            "positives": 211,
+            "positive_fraction": 0.2271259418729817,
+            "ap": 0.5106462831120654,
+            "roc_auc": 0.7644853397404586,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 7,
+                "positive_fraction": 0.04046242774566474,
+                "ap": 0.20882669899643025,
+                "roc_auc": 0.7444061962134251
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 44,
+                "positive_fraction": 0.38596491228070173,
+                "ap": 0.5775814876438325,
+                "roc_auc": 0.7454545454545454
+              },
+              "gt_600s": {
+                "posts": 642,
+                "positives": 160,
+                "positive_fraction": 0.24922118380062305,
+                "ap": 0.4890180723991663,
+                "roc_auc": 0.696563796680498
+              }
+            }
+          },
+          "test": {
+            "posts": 873,
+            "positives": 219,
+            "positive_fraction": 0.2508591065292096,
+            "ap": 0.5687962669701148,
+            "roc_auc": 0.7674863502436708,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 9,
+                "positive_fraction": 0.04736842105263158,
+                "ap": 0.11772512161060383,
+                "roc_auc": 0.7992633517495396
+              },
+              "61_to_600s": {
+                "posts": 100,
+                "positives": 30,
+                "positive_fraction": 0.3,
+                "ap": 0.5057947904509951,
+                "roc_auc": 0.7557142857142858
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 180,
+                "positive_fraction": 0.30874785591766724,
+                "ap": 0.5922234784930138,
+                "roc_auc": 0.7000964984835953
+              }
+            }
+          }
+        },
+        "NL_B": {
+          "fit_seconds": 1.141,
+          "features": 12,
+          "n_iter": 200,
+          "train": {
+            "posts": 4476,
+            "positives": 1119,
+            "positive_fraction": 0.25,
+            "ap": 0.6746616868648365,
+            "roc_auc": 0.8579220244042101,
+            "by_duration": {
+              "le_60s": {
+                "posts": 966,
+                "positives": 40,
+                "positive_fraction": 0.041407867494824016,
+                "ap": 0.5336219796888508,
+                "roc_auc": 0.9605561555075595
+              },
+              "61_to_600s": {
+                "posts": 569,
+                "positives": 211,
+                "positive_fraction": 0.37082601054481545,
+                "ap": 0.7707247440267821,
+                "roc_auc": 0.8479374619396859
+              },
+              "gt_600s": {
+                "posts": 2941,
+                "positives": 868,
+                "positive_fraction": 0.29513770826249575,
+                "ap": 0.6595786927617526,
+                "roc_auc": 0.8114080864127547
+              }
+            }
+          },
+          "validation": {
+            "posts": 929,
+            "positives": 211,
+            "positive_fraction": 0.2271259418729817,
+            "ap": 0.46620043544612594,
+            "roc_auc": 0.7289172134285602,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 7,
+                "positive_fraction": 0.04046242774566474,
+                "ap": 0.037678785969317244,
+                "roc_auc": 0.4238382099827883
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 44,
+                "positive_fraction": 0.38596491228070173,
+                "ap": 0.5894181816486666,
+                "roc_auc": 0.7493506493506493
+              },
+              "gt_600s": {
+                "posts": 642,
+                "positives": 160,
+                "positive_fraction": 0.24922118380062305,
+                "ap": 0.43783382491618283,
+                "roc_auc": 0.6495331950207468
+              }
+            }
+          },
+          "test": {
+            "posts": 873,
+            "positives": 219,
+            "positive_fraction": 0.2508591065292096,
+            "ap": 0.49432278218169384,
+            "roc_auc": 0.7436080041333277,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 9,
+                "positive_fraction": 0.04736842105263158,
+                "ap": 0.08981601427255866,
+                "roc_auc": 0.7108655616942909
+              },
+              "61_to_600s": {
+                "posts": 100,
+                "positives": 30,
+                "positive_fraction": 0.3,
+                "ap": 0.4566095811310846,
+                "roc_auc": 0.6997619047619048
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 180,
+                "positive_fraction": 0.30874785591766724,
+                "ap": 0.5364497362302959,
+                "roc_auc": 0.6803694513371933
+              }
+            }
+          }
+        },
+        "NL_BTI": {
+          "fit_seconds": 26.172,
+          "features": 595,
+          "n_iter": 200,
+          "train": {
+            "posts": 4476,
+            "positives": 1119,
+            "positive_fraction": 0.25,
+            "ap": 1.0,
+            "roc_auc": 1.0,
+            "by_duration": {
+              "le_60s": {
+                "posts": 966,
+                "positives": 40,
+                "positive_fraction": 0.041407867494824016,
+                "ap": 1.0000000000000002,
+                "roc_auc": 1.0
+              },
+              "61_to_600s": {
+                "posts": 569,
+                "positives": 211,
+                "positive_fraction": 0.37082601054481545,
+                "ap": 1.0,
+                "roc_auc": 1.0
+              },
+              "gt_600s": {
+                "posts": 2941,
+                "positives": 868,
+                "positive_fraction": 0.29513770826249575,
+                "ap": 1.0,
+                "roc_auc": 1.0
+              }
+            }
+          },
+          "validation": {
+            "posts": 929,
+            "positives": 211,
+            "positive_fraction": 0.2271259418729817,
+            "ap": 0.47153174745668136,
+            "roc_auc": 0.7314816037175408,
+            "by_duration": {
+              "le_60s": {
+                "posts": 173,
+                "positives": 7,
+                "positive_fraction": 0.04046242774566474,
+                "ap": 0.08070123280018333,
+                "roc_auc": 0.6428571428571428
+              },
+              "61_to_600s": {
+                "posts": 114,
+                "positives": 44,
+                "positive_fraction": 0.38596491228070173,
+                "ap": 0.5743002901932958,
+                "roc_auc": 0.7581168831168831
+              },
+              "gt_600s": {
+                "posts": 642,
+                "positives": 160,
+                "positive_fraction": 0.24922118380062305,
+                "ap": 0.4402741597766678,
+                "roc_auc": 0.6414419087136929
+              }
+            }
+          },
+          "test": {
+            "posts": 873,
+            "positives": 219,
+            "positive_fraction": 0.2508591065292096,
+            "ap": 0.5534549751700055,
+            "roc_auc": 0.7650775697149959,
+            "by_duration": {
+              "le_60s": {
+                "posts": 190,
+                "positives": 9,
+                "positive_fraction": 0.04736842105263158,
+                "ap": 0.12375938170293103,
+                "roc_auc": 0.7483118477593615
+              },
+              "61_to_600s": {
+                "posts": 100,
+                "positives": 30,
+                "positive_fraction": 0.3,
+                "ap": 0.5041471060285073,
+                "roc_auc": 0.7647619047619048
+              },
+              "gt_600s": {
+                "posts": 583,
+                "positives": 180,
+                "positive_fraction": 0.30874785591766724,
+                "ap": 0.5842809510650031,
+                "roc_auc": 0.6955610697546182
+              }
+            }
+          }
+        }
+      },
+      "bootstrap": {
+        "replicates": 1000,
+        "valid": 1000,
+        "invalid": 0,
+        "seed": 20261124,
+        "comparisons": {
+          "BT_tfidf_minus_B": {
+            "point": 0.09287086783744036,
+            "interval_95": [
+              0.04939055917388815,
+              0.13092589236999333
+            ]
+          },
+          "BI_minus_B": {
+            "point": 0.01789574575272035,
+            "interval_95": [
+              -0.009330581137450208,
+              0.04091510786450492
+            ]
+          },
+          "BTI_minus_BI": {
+            "point": 0.07822786974497975,
+            "interval_95": [
+              0.03863978479819348,
+              0.11661125573687257
+            ]
+          },
+          "BTI_minus_BT_tfidf": {
+            "point": 0.003252747660259736,
+            "interval_95": [
+              -0.017609736359728612,
+              0.022089965137077186
+            ]
+          },
+          "NL_BTI_minus_NL_B": {
+            "point": 0.05913219298831168,
+            "interval_95": [
+              0.003583355006485325,
+              0.10589744682978841
+            ]
+          }
+        }
+      }
+    }
+  },
+  "wall_seconds": 210.235
+}

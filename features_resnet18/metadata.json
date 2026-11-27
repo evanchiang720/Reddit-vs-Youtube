@@ -1,0 +1,17 @@
+{
+  "model": "resnet18",
+  "weights": "ResNet18_Weights.IMAGENET1K_V1",
+  "transform": "ImageClassification(\n    crop_size=[224]\n    resize_size=[256]\n    mean=[0.485, 0.456, 0.406]\n    std=[0.229, 0.224, 0.225]\n    interpolation=InterpolationMode.BILINEAR\n)",
+  "shape": [
+    6396,
+    512
+  ],
+  "dtype": "float32",
+  "encoder_state_before": "8db45349b0c98c0794b07f970492c7f8c93e400399359e8e17887b69c843cbc2",
+  "encoder_state_after": "8db45349b0c98c0794b07f970492c7f8c93e400399359e8e17887b69c843cbc2",
+  "encoder_finetunes": 0,
+  "features_sha256": "a8fa5ba85f455e860cc34ac9c78efdbcd4811c914060844638813563c45c1187",
+  "video_ids_sha256": "7b1aa9b6a95c287ab8f1c982675dc8054c4f49545c904efc4b20f46f8e3bbf20",
+  "torch_version": "2.8.0+cu126",
+  "wall_seconds": 102.703
+}

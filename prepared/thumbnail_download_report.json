@@ -1,0 +1,31 @@
+{
+  "total_videos": 6451,
+  "counts": {
+    "already_valid": 1943,
+    "downloaded_hqdefault": 4453,
+    "downloaded_mqdefault": 0,
+    "failed": 55
+  },
+  "failed_sample": [
+    "14FaLQwOVcY",
+    "1QOzO38VlmI",
+    "1WbsVxK67rs",
+    "4MigmLdbnR0",
+    "5TwfJ28GAMs",
+    "6WWenDRF1mA",
+    "8AyO9a54Tgg",
+    "8KyGHPYezt8",
+    "9oghDU-xLsc",
+    "ANTxTiBZPV8",
+    "ARKziHn2DaE",
+    "B-Xa0JzGIow",
+    "C71vUS1BNQA",
+    "CQg1hTgvqgg",
+    "EmV6E6OHY0U",
+    "GW5DWnoCkS4",
+    "Gd044zF4qdo",
+    "JycdqSCSCVo",
+    "K1-i_DSgXgE",
+    "L19zCKLM658"
+  ]
+}

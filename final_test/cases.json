@@ -1,0 +1,90 @@
+{
+  "true_positive": [
+    {
+      "video_id": "x3MQ6naTiyk",
+      "publish_date": "2025-04-17",
+      "duration_seconds": 17,
+      "views": 12470,
+      "title": "【COA致勝時刻】Gr戰隊 - 小組賽首個四跑",
+      "label": 1,
+      "B_score": -0.9849628658256532,
+      "BTI_score": 0.9167318875384745
+    },
+    {
+      "video_id": "NnrOKDfheAA",
+      "publish_date": "2019-11-07",
+      "duration_seconds": 5392,
+      "views": 7216,
+      "title": "【西呱、Alex】第五人格 (2019-11-06)排位",
+      "label": 1,
+      "B_score": 1.0627990162313432,
+      "BTI_score": 2.856985925411082
+    }
+  ],
+  "false_negative": [
+    {
+      "video_id": "afHRGMK6W9I",
+      "publish_date": "2021-03-11",
+      "duration_seconds": 2114,
+      "views": 4209,
+      "title": "【cC灬Alex】第五人格 (2021-03-09)排位",
+      "label": 1,
+      "B_score": -1.5118659970582065,
+      "BTI_score": -1.3664760993192302
+    },
+    {
+      "video_id": "8gmSHpy4pbU",
+      "publish_date": "2026-01-01",
+      "duration_seconds": 10460,
+      "views": 6175,
+      "title": "第五人格 (2025-12-31)IVL秋季賽 季後賽 Day 1",
+      "label": 1,
+      "B_score": -2.487037909917152,
+      "BTI_score": -1.1245668344548423
+    }
+  ],
+  "true_negative": [
+    {
+      "video_id": "w8rOHEhcKT0",
+      "publish_date": "2026-01-26",
+      "duration_seconds": 21,
+      "views": 2668,
+      "title": "【桃晚安/Persica】合拍掉落小片段",
+      "label": 0,
+      "B_score": -1.7022796342057551,
+      "BTI_score": -0.9337667981829388
+    },
+    {
+      "video_id": "d1H12D07ky0",
+      "publish_date": "2021-02-14",
+      "duration_seconds": 264,
+      "views": 1060,
+      "title": "【虎牙伯千】索然無味的一把~",
+      "label": 0,
+      "B_score": -0.9971483191993258,
+      "BTI_score": -2.6340818682813745
+    }
+  ],
+  "false_positive": [
+    {
+      "video_id": "XcmtfrwpzgU",
+      "publish_date": "2025-09-06",
+      "duration_seconds": 152,
+      "views": 1970,
+      "title": "【桃晚安】休賽期在搞毛 | 日常vlog",
+      "label": 0,
+      "B_score": -0.8830286111598307,
+      "BTI_score": 0.0255333152780725
+    },
+    {
+      "video_id": "yiSDK_RDv5A",
+      "publish_date": "2025-11-10",
+      "duration_seconds": 27,
+      "views": 2600,
+      "title": "【IVL致勝時刻】WBG_Koting(空調): 飛行家關鍵扛壓",
+      "label": 0,
+      "B_score": -0.6179637730407231,
+      "BTI_score": 1.135107974812849
+    }
+  ]
+}

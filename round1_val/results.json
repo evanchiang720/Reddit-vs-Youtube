@@ -1,0 +1,716 @@
+{
+  "sklearn_version": "1.2.1",
+  "population": "has_thumbnail == True; train and validation only",
+  "target": "views > 4060.5",
+  "train_q75_views": 4060.5,
+  "constant_reference": {
+    "train_ap": 0.2500548365869708,
+    "validation_ap": 0.22703273495248152
+  },
+  "tfidf_vocab_size": 3903,
+  "svd_explained_variance_sum": 0.587658625496599,
+  "models": {
+    "B": {
+      "type": "linear_logistic",
+      "fit": {
+        "fit_seconds": 0.0,
+        "iterations": [
+          31
+        ],
+        "warnings": [],
+        "features": 12
+      },
+      "train": {
+        "posts": 4559,
+        "positives": 1140,
+        "positive_fraction": 0.2500548365869708,
+        "ap": 0.5273865366173072,
+        "roc_auc": 0.7609487487364213,
+        "by_duration": {
+          "le_60s": {
+            "posts": 1008,
+            "positives": 308,
+            "positive_fraction": 0.3055555555555556,
+            "ap": 0.43259120138542706,
+            "roc_auc": 0.6914981447124304
+          },
+          "61_to_600s": {
+            "posts": 574,
+            "positives": 70,
+            "positive_fraction": 0.12195121951219512,
+            "ap": 0.13928036975388203,
+            "roc_auc": 0.5418083900226758
+          },
+          "gt_600s": {
+            "posts": 2977,
+            "positives": 762,
+            "positive_fraction": 0.25596237823312057,
+            "ap": 0.6483194034773941,
+            "roc_auc": 0.8223123774313763
+          }
+        }
+      },
+      "validation": {
+        "posts": 947,
+        "positives": 215,
+        "positive_fraction": 0.22703273495248152,
+        "ap": 0.4733770647904716,
+        "roc_auc": 0.7344834159359512,
+        "by_duration": {
+          "le_60s": {
+            "posts": 181,
+            "positives": 57,
+            "positive_fraction": 0.3149171270718232,
+            "ap": 0.38011749810835394,
+            "roc_auc": 0.5955715902659876
+          },
+          "61_to_600s": {
+            "posts": 115,
+            "positives": 7,
+            "positive_fraction": 0.06086956521739131,
+            "ap": 0.14693839346027043,
+            "roc_auc": 0.5251322751322751
+          },
+          "gt_600s": {
+            "posts": 651,
+            "positives": 151,
+            "positive_fraction": 0.23195084485407066,
+            "ap": 0.5748207827538971,
+            "roc_auc": 0.8062450331125827
+          }
+        }
+      }
+    },
+    "BT_form": {
+      "type": "linear_logistic",
+      "fit": {
+        "fit_seconds": 0.015,
+        "iterations": [
+          44
+        ],
+        "warnings": [],
+        "features": 19
+      },
+      "train": {
+        "posts": 4559,
+        "positives": 1140,
+        "positive_fraction": 0.2500548365869708,
+        "ap": 0.5737463884928549,
+        "roc_auc": 0.7714164396073543,
+        "by_duration": {
+          "le_60s": {
+            "posts": 1008,
+            "positives": 308,
+            "positive_fraction": 0.3055555555555556,
+            "ap": 0.43247823942235786,
+            "roc_auc": 0.6876971243042672
+          },
+          "61_to_600s": {
+            "posts": 574,
+            "positives": 70,
+            "positive_fraction": 0.12195121951219512,
+            "ap": 0.18844731508383067,
+            "roc_auc": 0.6178713151927437
+          },
+          "gt_600s": {
+            "posts": 2977,
+            "positives": 762,
+            "positive_fraction": 0.25596237823312057,
+            "ap": 0.6858050116661056,
+            "roc_auc": 0.8219228239810881
+          }
+        }
+      },
+      "validation": {
+        "posts": 947,
+        "positives": 215,
+        "positive_fraction": 0.22703273495248152,
+        "ap": 0.5427801750823054,
+        "roc_auc": 0.7529927563858178,
+        "by_duration": {
+          "le_60s": {
+            "posts": 181,
+            "positives": 57,
+            "positive_fraction": 0.3149171270718232,
+            "ap": 0.3834622476831109,
+            "roc_auc": 0.6096491228070176
+          },
+          "61_to_600s": {
+            "posts": 115,
+            "positives": 7,
+            "positive_fraction": 0.06086956521739131,
+            "ap": 0.21243341911544675,
+            "roc_auc": 0.6878306878306879
+          },
+          "gt_600s": {
+            "posts": 651,
+            "positives": 151,
+            "positive_fraction": 0.23195084485407066,
+            "ap": 0.6364254064459911,
+            "roc_auc": 0.8073377483443709
+          }
+        }
+      }
+    },
+    "BT_tfidf": {
+      "type": "linear_logistic",
+      "fit": {
+        "fit_seconds": 0.094,
+        "iterations": [
+          133
+        ],
+        "warnings": [],
+        "features": 3922
+      },
+      "train": {
+        "posts": 4559,
+        "positives": 1140,
+        "positive_fraction": 0.2500548365869708,
+        "ap": 0.8743104449688922,
+        "roc_auc": 0.9460235115428232,
+        "by_duration": {
+          "le_60s": {
+            "posts": 1008,
+            "positives": 308,
+            "positive_fraction": 0.3055555555555556,
+            "ap": 0.8242914586990748,
+            "roc_auc": 0.895199443413729
+          },
+          "61_to_600s": {
+            "posts": 574,
+            "positives": 70,
+            "positive_fraction": 0.12195121951219512,
+            "ap": 0.48468528915691605,
+            "roc_auc": 0.871655328798186
+          },
+          "gt_600s": {
+            "posts": 2977,
+            "positives": 762,
+            "positive_fraction": 0.25596237823312057,
+            "ap": 0.9150745556757244,
+            "roc_auc": 0.965665973468892
+          }
+        }
+      },
+      "validation": {
+        "posts": 947,
+        "positives": 215,
+        "positive_fraction": 0.22703273495248152,
+        "ap": 0.8045899243896253,
+        "roc_auc": 0.918611005210319,
+        "by_duration": {
+          "le_60s": {
+            "posts": 181,
+            "positives": 57,
+            "positive_fraction": 0.3149171270718232,
+            "ap": 0.6288506037551672,
+            "roc_auc": 0.7782965478211658
+          },
+          "61_to_600s": {
+            "posts": 115,
+            "positives": 7,
+            "positive_fraction": 0.06086956521739131,
+            "ap": 0.29486828183636693,
+            "roc_auc": 0.8809523809523809
+          },
+          "gt_600s": {
+            "posts": 651,
+            "positives": 151,
+            "positive_fraction": 0.23195084485407066,
+            "ap": 0.878844829129214,
+            "roc_auc": 0.9511920529801324
+          }
+        }
+      }
+    },
+    "BI": {
+      "type": "linear_logistic",
+      "fit": {
+        "fit_seconds": 0.406,
+        "iterations": [
+          110
+        ],
+        "warnings": [],
+        "features": 524
+      },
+      "train": {
+        "posts": 4559,
+        "positives": 1140,
+        "positive_fraction": 0.2500548365869708,
+        "ap": 0.6816636604450288,
+        "roc_auc": 0.8492305639794133,
+        "by_duration": {
+          "le_60s": {
+            "posts": 1008,
+            "positives": 308,
+            "positive_fraction": 0.3055555555555556,
+            "ap": 0.62142427285513,
+            "roc_auc": 0.7861317254174398
+          },
+          "61_to_600s": {
+            "posts": 574,
+            "positives": 70,
+            "positive_fraction": 0.12195121951219512,
+            "ap": 0.1832289731799465,
+            "roc_auc": 0.5955498866213152
+          },
+          "gt_600s": {
+            "posts": 2977,
+            "positives": 762,
+            "positive_fraction": 0.25596237823312057,
+            "ap": 0.7626763445909809,
+            "roc_auc": 0.8967372306452663
+          }
+        }
+      },
+      "validation": {
+        "posts": 947,
+        "positives": 215,
+        "positive_fraction": 0.22703273495248152,
+        "ap": 0.6093210537045108,
+        "roc_auc": 0.8189159994916763,
+        "by_duration": {
+          "le_60s": {
+            "posts": 181,
+            "positives": 57,
+            "positive_fraction": 0.3149171270718232,
+            "ap": 0.48534296750689054,
+            "roc_auc": 0.6802490096208262
+          },
+          "61_to_600s": {
+            "posts": 115,
+            "positives": 7,
+            "positive_fraction": 0.06086956521739131,
+            "ap": 0.13369733310722623,
+            "roc_auc": 0.5555555555555556
+          },
+          "gt_600s": {
+            "posts": 651,
+            "positives": 151,
+            "positive_fraction": 0.23195084485407066,
+            "ap": 0.7079429039663239,
+            "roc_auc": 0.880887417218543
+          }
+        }
+      }
+    },
+    "BTI": {
+      "type": "linear_logistic",
+      "fit": {
+        "fit_seconds": 0.703,
+        "iterations": [
+          159
+        ],
+        "warnings": [],
+        "features": 4434
+      },
+      "train": {
+        "posts": 4559,
+        "positives": 1140,
+        "positive_fraction": 0.2500548365869708,
+        "ap": 0.8898174907208704,
+        "roc_auc": 0.9531647193444271,
+        "by_duration": {
+          "le_60s": {
+            "posts": 1008,
+            "positives": 308,
+            "positive_fraction": 0.3055555555555556,
+            "ap": 0.8346291986190807,
+            "roc_auc": 0.9100139146567718
+          },
+          "61_to_600s": {
+            "posts": 574,
+            "positives": 70,
+            "positive_fraction": 0.12195121951219512,
+            "ap": 0.5116924903360145,
+            "roc_auc": 0.8823696145124716
+          },
+          "gt_600s": {
+            "posts": 2977,
+            "positives": 762,
+            "positive_fraction": 0.25596237823312057,
+            "ap": 0.927693567689403,
+            "roc_auc": 0.9700408216467299
+          }
+        }
+      },
+      "validation": {
+        "posts": 947,
+        "positives": 215,
+        "positive_fraction": 0.22703273495248152,
+        "ap": 0.8122591795928689,
+        "roc_auc": 0.9260261786758165,
+        "by_duration": {
+          "le_60s": {
+            "posts": 181,
+            "positives": 57,
+            "positive_fraction": 0.3149171270718232,
+            "ap": 0.6178378833632165,
+            "roc_auc": 0.7876344086021505
+          },
+          "61_to_600s": {
+            "posts": 115,
+            "positives": 7,
+            "positive_fraction": 0.06086956521739131,
+            "ap": 0.28899789580904134,
+            "roc_auc": 0.8664021164021163
+          },
+          "gt_600s": {
+            "posts": 651,
+            "positives": 151,
+            "positive_fraction": 0.23195084485407066,
+            "ap": 0.8856682166959889,
+            "roc_auc": 0.9574172185430464
+          }
+        }
+      }
+    },
+    "NL_B": {
+      "type": "hist_gradient_boosting",
+      "fit": {
+        "fit_seconds": 1.109,
+        "n_iter": 200,
+        "warnings": [],
+        "features": 12
+      },
+      "train": {
+        "posts": 4559,
+        "positives": 1140,
+        "positive_fraction": 0.2500548365869708,
+        "ap": 0.7885387392542808,
+        "roc_auc": 0.9041963639722294,
+        "by_duration": {
+          "le_60s": {
+            "posts": 1008,
+            "positives": 308,
+            "positive_fraction": 0.3055555555555556,
+            "ap": 0.6340083474505533,
+            "roc_auc": 0.8047472170686456
+          },
+          "61_to_600s": {
+            "posts": 574,
+            "positives": 70,
+            "positive_fraction": 0.12195121951219512,
+            "ap": 0.4186333216093058,
+            "roc_auc": 0.8291383219954648
+          },
+          "gt_600s": {
+            "posts": 2977,
+            "positives": 762,
+            "positive_fraction": 0.25596237823312057,
+            "ap": 0.8576116921312186,
+            "roc_auc": 0.9355678593223251
+          }
+        }
+      },
+      "validation": {
+        "posts": 947,
+        "positives": 215,
+        "positive_fraction": 0.22703273495248152,
+        "ap": 0.6683510224170406,
+        "roc_auc": 0.822207396111323,
+        "by_duration": {
+          "le_60s": {
+            "posts": 181,
+            "positives": 57,
+            "positive_fraction": 0.3149171270718232,
+            "ap": 0.49734370873361083,
+            "roc_auc": 0.6538624787775892
+          },
+          "61_to_600s": {
+            "posts": 115,
+            "positives": 7,
+            "positive_fraction": 0.06086956521739131,
+            "ap": 0.14188243967493838,
+            "roc_auc": 0.5998677248677249
+          },
+          "gt_600s": {
+            "posts": 651,
+            "positives": 151,
+            "positive_fraction": 0.23195084485407066,
+            "ap": 0.7359431193529017,
+            "roc_auc": 0.8590993377483445
+          }
+        }
+      }
+    },
+    "NL_BT": {
+      "type": "hist_gradient_boosting",
+      "fit": {
+        "fit_seconds": 4.031,
+        "n_iter": 200,
+        "warnings": [],
+        "features": 83
+      },
+      "train": {
+        "posts": 4559,
+        "positives": 1140,
+        "positive_fraction": 0.2500548365869708,
+        "ap": 0.9996128823616585,
+        "roc_auc": 0.9998712047741465,
+        "by_duration": {
+          "le_60s": {
+            "posts": 1008,
+            "positives": 308,
+            "positive_fraction": 0.3055555555555556,
+            "ap": 0.9978816764709294,
+            "roc_auc": 0.9990630797773655
+          },
+          "61_to_600s": {
+            "posts": 574,
+            "positives": 70,
+            "positive_fraction": 0.12195121951219512,
+            "ap": 0.9973891855359103,
+            "roc_auc": 0.9996315192743764
+          },
+          "gt_600s": {
+            "posts": 2977,
+            "positives": 762,
+            "positive_fraction": 0.25596237823312057,
+            "ap": 0.9999879510793142,
+            "roc_auc": 0.9999958526628866
+          }
+        }
+      },
+      "validation": {
+        "posts": 947,
+        "positives": 215,
+        "positive_fraction": 0.22703273495248152,
+        "ap": 0.8146593114125933,
+        "roc_auc": 0.9221247934934554,
+        "by_duration": {
+          "le_60s": {
+            "posts": 181,
+            "positives": 57,
+            "positive_fraction": 0.3149171270718232,
+            "ap": 0.62121006188892,
+            "roc_auc": 0.7617430673457838
+          },
+          "61_to_600s": {
+            "posts": 115,
+            "positives": 7,
+            "positive_fraction": 0.06086956521739131,
+            "ap": 0.33357843137254894,
+            "roc_auc": 0.8849206349206349
+          },
+          "gt_600s": {
+            "posts": 651,
+            "positives": 151,
+            "positive_fraction": 0.23195084485407066,
+            "ap": 0.88951876274053,
+            "roc_auc": 0.9568344370860927
+          }
+        }
+      }
+    },
+    "NL_BI": {
+      "type": "hist_gradient_boosting",
+      "fit": {
+        "fit_seconds": 23.203,
+        "n_iter": 200,
+        "warnings": [],
+        "features": 524
+      },
+      "train": {
+        "posts": 4559,
+        "positives": 1140,
+        "positive_fraction": 0.2500548365869708,
+        "ap": 1.0,
+        "roc_auc": 1.0,
+        "by_duration": {
+          "le_60s": {
+            "posts": 1008,
+            "positives": 308,
+            "positive_fraction": 0.3055555555555556,
+            "ap": 1.0,
+            "roc_auc": 1.0
+          },
+          "61_to_600s": {
+            "posts": 574,
+            "positives": 70,
+            "positive_fraction": 0.12195121951219512,
+            "ap": 0.9999999999999998,
+            "roc_auc": 1.0
+          },
+          "gt_600s": {
+            "posts": 2977,
+            "positives": 762,
+            "positive_fraction": 0.25596237823312057,
+            "ap": 1.0,
+            "roc_auc": 1.0
+          }
+        }
+      },
+      "validation": {
+        "posts": 947,
+        "positives": 215,
+        "positive_fraction": 0.22703273495248152,
+        "ap": 0.7150623257696335,
+        "roc_auc": 0.8779196848392425,
+        "by_duration": {
+          "le_60s": {
+            "posts": 181,
+            "positives": 57,
+            "positive_fraction": 0.3149171270718232,
+            "ap": 0.5356959325730088,
+            "roc_auc": 0.7317487266553481
+          },
+          "61_to_600s": {
+            "posts": 115,
+            "positives": 7,
+            "positive_fraction": 0.06086956521739131,
+            "ap": 0.2316762090955639,
+            "roc_auc": 0.7486772486772486
+          },
+          "gt_600s": {
+            "posts": 651,
+            "positives": 151,
+            "positive_fraction": 0.23195084485407066,
+            "ap": 0.7850531279038329,
+            "roc_auc": 0.9138543046357616
+          }
+        }
+      }
+    },
+    "NL_BTI": {
+      "type": "hist_gradient_boosting",
+      "fit": {
+        "fit_seconds": 26.718,
+        "n_iter": 200,
+        "warnings": [],
+        "features": 595
+      },
+      "train": {
+        "posts": 4559,
+        "positives": 1140,
+        "positive_fraction": 0.2500548365869708,
+        "ap": 1.0,
+        "roc_auc": 1.0,
+        "by_duration": {
+          "le_60s": {
+            "posts": 1008,
+            "positives": 308,
+            "positive_fraction": 0.3055555555555556,
+            "ap": 1.0,
+            "roc_auc": 1.0
+          },
+          "61_to_600s": {
+            "posts": 574,
+            "positives": 70,
+            "positive_fraction": 0.12195121951219512,
+            "ap": 0.9999999999999998,
+            "roc_auc": 1.0
+          },
+          "gt_600s": {
+            "posts": 2977,
+            "positives": 762,
+            "positive_fraction": 0.25596237823312057,
+            "ap": 1.0,
+            "roc_auc": 1.0
+          }
+        }
+      },
+      "validation": {
+        "posts": 947,
+        "positives": 215,
+        "positive_fraction": 0.22703273495248152,
+        "ap": 0.808520667069572,
+        "roc_auc": 0.9200152497140677,
+        "by_duration": {
+          "le_60s": {
+            "posts": 181,
+            "positives": 57,
+            "positive_fraction": 0.3149171270718232,
+            "ap": 0.6372684494931578,
+            "roc_auc": 0.7901810979060555
+          },
+          "61_to_600s": {
+            "posts": 115,
+            "positives": 7,
+            "positive_fraction": 0.06086956521739131,
+            "ap": 0.35913339694852303,
+            "roc_auc": 0.8862433862433862
+          },
+          "gt_600s": {
+            "posts": 651,
+            "positives": 151,
+            "positive_fraction": 0.23195084485407066,
+            "ap": 0.8716762792480499,
+            "roc_auc": 0.9490728476821192
+          }
+        }
+      }
+    }
+  },
+  "bootstrap": {
+    "replicates": 1000,
+    "valid": 1000,
+    "invalid": 0,
+    "seed": 20261124,
+    "comparisons": {
+      "BT_form_minus_B": {
+        "point": 0.06940311029183377,
+        "interval_95": [
+          0.04577827800536773,
+          0.08600509205639927
+        ]
+      },
+      "BT_tfidf_minus_B": {
+        "point": 0.3312128595991537,
+        "interval_95": [
+          0.2653455576030874,
+          0.3904991327882118
+        ]
+      },
+      "BI_minus_B": {
+        "point": 0.13594398891403925,
+        "interval_95": [
+          0.09596424306580877,
+          0.1689229370490373
+        ]
+      },
+      "BTI_minus_BI": {
+        "point": 0.20293812588835802,
+        "interval_95": [
+          0.15536694346757945,
+          0.25357261854530966
+        ]
+      },
+      "BTI_minus_BT_tfidf": {
+        "point": 0.007669255203243575,
+        "interval_95": [
+          -0.004010026756614282,
+          0.021511186447796666
+        ]
+      },
+      "NL_BT_minus_NL_B": {
+        "point": 0.1463082889955527,
+        "interval_95": [
+          0.0969257468922284,
+          0.1946052215454809
+        ]
+      },
+      "NL_BI_minus_NL_B": {
+        "point": 0.04671130335259288,
+        "interval_95": [
+          -0.0005081913379918367,
+          0.09657619216886797
+        ]
+      },
+      "NL_BTI_minus_NL_B": {
+        "point": 0.14016964465253146,
+        "interval_95": [
+          0.09156768461736611,
+          0.1924349296032652
+        ]
+      },
+      "NL_BTI_minus_BTI": {
+        "point": -0.003738512523296822,
+        "interval_95": [
+          -0.02805421443267886,
+          0.021596003343094985
+        ]
+      }
+    }
+  }
+}
